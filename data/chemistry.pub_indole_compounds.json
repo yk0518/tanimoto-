@@ -1,0 +1,3858 @@
+[{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CCC(=O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C=O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C(=O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CC(=O)C(=O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=CN2"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C3=C(N2)N=C(C=C3)N"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C(=O)C(=O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CO"
+},
+{
+  "smiles": "C1=CC2=C3C(=C1)C(=O)NC3=CC=C2"
+},
+{
+  "smiles": "C1CN(CCN1)C2=CC=CC3=C2C=CN3"
+},
+{
+  "smiles": "CC1=CC2=C(NC3=CC=CC=C32)N=C1N"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=C(N2)C(=O)O"
+},
+{
+  "smiles": "CC1=C2C(=C(N=C1N)C)C3=CC=CC=C3N2"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CC=O"
+},
+{
+  "smiles": "CC(C)(CCNC1=NC2=C(C3=CC=CC=C3N2C)N=N1)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C/C=N/O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CC(C(=O)O)O"
+},
+{
+  "smiles": "C1CC2=C(C1)NC3=CC=CC=C23"
+},
+{
+  "smiles": "COC1=C(C(=C2C(=C1)C=C(N2)C(=O)N3CC(C4=C3C=C(C5=CC=CC=C54)N)CCl)OC)OC"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C(=O)C(=O)N"
+},
+{
+  "smiles": "CN1CCC(CC1)C2=CNC3=C2C=C(C=C3)NC(=O)C4=CC=C(C=C4)F"
+},
+{
+  "smiles": "CN1C2=CC=CC=C2C(=C1SSC3=C(C4=CC=CC=C4N3C)C(=O)NC5=CC=CC=C5)C(=O)NC6=CC=CC=C6"
+},
+{
+  "smiles": "CC(CC1=CC2=C(C=C1)NC=C2)N"
+},
+{
+  "smiles": "CC1=CC=C(C2=CC=CC=C12)C(=O)C3=CN(C4=CC=CC=C43)CCCCCF"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CCBr"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CC#N"
+},
+{
+  "smiles": "CCOC(=O)CC1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "C1C(C(=O)NC1=O)C2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "CC1=C2C(=CC=C1)C(C(=O)N2)(C3=CC=C(C=C3)O)C4=CC=C(C=C4)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=C(N2)C3=CC=CC=N3"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CC3=C(C4=CC=CC=C4N3)CC(=O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C(=O)CO"
+},
+{
+  "smiles": "CN(C)CCC1=CNC2=C1C=C(C=C2)NS(=O)(=O)C3=C(N=C4N3C=CS4)Cl"
+},
+{
+  "smiles": "C1C(NC2=CC=CC=C21)C3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "CC1(CC(C2=C1C3=CC=CC=C3N2)(C)C4=CNC5=CC=CC=C54)C"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CC3=C(NC4=CC=CC=C43)CC5=CNC6=CC=CC=C65"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C3=CC=NC=C3"
+},
+{
+  "smiles": "C1=CC(=CC=C1C[C@@H](C(=O)NCC(=O)N)NC(=O)COC2=CC3=C(C=C2)NC=C3CCN)O"
+},
+{
+  "smiles": "CN1C2=CC=CC=C2C3=C1C=C(C(=O)N3C4=CC=C(C=C4)[N+](=O)[O-])C#N"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CC(=N)C(=O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C(=O)C(=O)C3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=C(N2)C3=CC(=CC=C3)C(=O)C4=CC5=CC=CC=C5N4"
+},
+{
+  "smiles": "COC1=C(C=C2C(=C1)C3(CCC3)C(=N2)N)OCCCN4CCCC4"
+},
+{
+  "smiles": "COC1=CC2=C(C=C1)NC=C2C3=CCNCC3"
+},
+{
+  "smiles": "CC(C)(C(=O)N1CCN(CC1)C2=CC(=C(C=C2)C(F)(F)F)C3=C(C(=O)NC3=O)C4=CNC5=CC=CC=C54)O"
+},
+{
+  "smiles": "CCC1=CC=C(C2=CC=CC=C12)C(=O)C3=CN(C4=CC=CC=C43)CCCCCF"
+},
+{
+  "smiles": "CN1C2=C(C=C(C=C2)F)C3=C1C(=O)N(C=C3C(=O)N4CCCC4)C5=CC=CC=C5"
+},
+{
+  "smiles": "C1CC(C(=O)NC1)C(=O)NCCC2=CNC3=C2C=C(C=C3)O"
+},
+{
+  "smiles": "C1CCC(CC1)CN2C=C(C3=CC=CC=C32)C(=O)OC4=CC=CC5=C4N=CC=C5"
+},
+{
+  "smiles": "COC1=CC=C(C=C1)CNC(=O)C(=O)C2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "C1=CNC2=C(C=C(C=C21)C(CN)O)C(=O)N"
+},
+{
+  "smiles": "CC1=CC(=NN1C2=NN=C(C3=C2NC4=CC=CC=C43)NN)C"
+},
+{
+  "smiles": "CC1=C2C3=CC=CC=C3NC2=CC(=N1)NO"
+},
+{
+  "smiles": "C1CN2C(=CC3=CC=CC=C32)CN1"
+},
+{
+  "smiles": "C1=CC2=C(C=CN2)C=C1C(=O)N"
+},
+{
+  "smiles": "CC1(C(C1(C)C)C(=O)C2=CNC3=CC=CC=C32)C"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=CC=C2C(=O)C3=CN(C4=CC=CC=C43)CCCCCCl"
+},
+{
+  "smiles": "C1CC2=C3C(=CC=C2)N(S(=O)(=O)N3C1)CCN4CCC(CC4)CC5=CNC6=C5C=C(C=C6)F"
+},
+{
+  "smiles": "CCOC(=O)CCCC1(C2=CC=CC=C2N(C1=O)C3=CC=CC=C3)CC4=CC=NC=C4.Cl"
+},
+{
+  "smiles": "CS(=O)(=O)N1CCN(CC1)CC2=CC3=C(C=C2)NC(=C3)C4=CC5=CC=CC=C5NC4=O"
+},
+{
+  "smiles": "C[N+]1=CC=C(C=C1)/C=C/C2=CNC3=CC=CC=C32.[Cl-]"
+},
+{
+  "smiles": "CCCC1=C(C=CC(=C1)OC2=CC=CC=C2)OCCC3=CC4=C(N3)C=CC(=C4)CC(=O)O"
+},
+{
+  "smiles": "CN(C)C1CCC2=C(C1)C3=C(C=C2)NC=C3"
+},
+{
+  "smiles": "C1CN2C3=C(C=CC(=C3)F)C(=C2C1CC(=O)O)SC4=CC=C(C=C4)Cl"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CC(C[C@@H](C(=O)O)N)(C(=O)O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CC(=O)NCC(=O)O"
+},
+{
+  "smiles": "C1=CC=C(C=C1)S(=O)(=O)N2C3=CC=CC=C3C=C2C4(C=CC(=O)C=C4)O"
+},
+{
+  "smiles": "C1=CC2=C(C(=C1)[N+](=O)[O-])NC(=C2)C(=O)O"
+},
+{
+  "smiles": "C1CN(C=CC1C2=CC=CC=C2)CCCCC3=CNC4=CC=CC=C43.Cl"
+},
+{
+  "smiles": "CCCCCC(C)OC1=C2C=CNC2=C(C=C1)C3CCCC(C3)O"
+},
+{
+  "smiles": "C1=CC(=C(C=C1C2=CC3=C(N2)C=C(C=C3)C(=O)O)OCC(=O)O)N(CC(=O)O)CC(=O)O"
+},
+{
+  "smiles": "CCOC(=O)C1=C(N(C2=C1C(=O)C3=CC=CC=C3C2=O)C)N"
+},
+{
+  "smiles": "C1=CC2=C(C=C1Br)C(=CN2)CC(=O)NO"
+},
+{
+  "smiles": "CC1=C(C2=C(N1)C=CC(=C2)Cl)C3=CCNCC3"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C(=O)NC3=CN=CC=C3"
+},
+{
+  "smiles": "C1C2CC3CC1CC(C2)(C3)NC(=O)C4=CN(C5=CC=CC=C54)CCCCCF"
+},
+{
+  "smiles": "CC(CC1=CNC2=C1C=C(C=C2)OCC3=CC=CS3)N"
+},
+{
+  "smiles": "C1CN(CCN1CC2=CC=CC=C2)CC3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "CC1=C2C(CCN2C3=C(C(=C(C(=C13)O)N4CC4)C)O)OC(=O)C"
+},
+{
+  "smiles": "COC1=CC2=C(C=C1)NC3=C2C=CN=C3C4=CC=CC5=CC=CC=C54"
+},
+{
+  "smiles": "C1=CC2=C(C=CN2)C=C1C(=O)O"
+},
+{
+  "smiles": "COC1=C(C=C(C=C1)C2C3=C(CC(N2)C(=O)O)C4=CC=CC=C4N3)CN5CCN(CC5)C6=CC=CC=C6F"
+},
+{
+  "smiles": "CC1(C(C1(C)C)C(=O)C2=CN(C3=CC=CC=C32)CCN4CCOCC4)C"
+},
+{
+  "smiles": "CC(C)OC(=O)C1=CN(CC(C2=C1NC3=C2C=CC(=C3)F)(C)C)C(=O)C4=CC=C(C=C4)OCCCN5CCOCC5"
+},
+{
+  "smiles": "COC1=C(C=C2C[C@@H]3C(=O)N[C@@H](C(=O)N3CC2=C1O)CC4=CNC5=CC=CC=C54)O"
+},
+{
+  "smiles": "CCCCCCN(CCCCCC)C(=O)CC1=C(NC2=CC=CC=C21)C3=CC=C(C=C3)F"
+},
+{
+  "smiles": "CC1=CC=C(C=C1)SC2=CC=CC3=C2C4=C(N=C(N=C4N3)N)N"
+},
+{
+  "smiles": "CC(C)N1C=C2CC(CC3=C2C1=CC=C3)N(C)CCC(=O)NC4CCCCC4"
+},
+{
+  "smiles": "C1=CC=C2C(=NC3=CC=CC=C23)C=C1"
+},
+{
+  "smiles": "CN(CCN1C=CC2=CC=CC=C21)C3=CC=CC=C3"
+},
+{
+  "smiles": "CCCN(CCC)C1CCC2=C(C1)C=C3C(=C2)C=CN3"
+},
+{
+  "smiles": "CN(CC1=CC=CC=C1)[C@@H](CC2(CCC(C=C2)(O)O)C(=O)C3=CNC4=CC=CC=C43)C(=O)NC(=O)[C@@H]5CCCN5"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C3=CN=C(C=C3N2)N"
+},
+{
+  "smiles": "C1=CC2=C(C=C1O)NC=C2CC(=O)N"
+},
+{
+  "smiles": "CC1=C2C3=CC=CC=C3NC2=CC(=N1)N"
+},
+{
+  "smiles": "C1CN(CC2=C1NC3=C2C=C(C=C3)CC(=O)O)CC4=CC=CC=C4"
+},
+{
+  "smiles": "C1CN(CCC1C2=C(C=CC=C2Cl)F)CC3=C(N(C4=CC=CC=C43)CC(=O)N)C(=O)N5CCOCC5"
+},
+{
+  "smiles": "C1COCC2=C1C3=CC=CC=C3N2"
+},
+{
+  "smiles": "C#CCNC(=O)C1=CC2=CC=CC=C2N1"
+},
+{
+  "smiles": "CN1CCCC[C@@H]1CN2C=C(C3=CC=CC=C32)C(=O)C4=CC=CC=C4I"
+},
+{
+  "smiles": "C1=CC=C(C=C1)C2=C(NC3=C2C=C(C=C3)S(=O)(=O)N)C(=O)NN"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C3=C(N2C4=CC=C(C=C4)N)C=NC=C3"
+},
+{
+  "smiles": "CC1=CC=C(C=C1)S(=O)(=O)O.C1CN=C(N1)CC2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=C(N2)C(=O)[O-]"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=CN2CCN3C=CC4=CC=CC=C43"
+},
+{
+  "smiles": "C1=CC=C(C=C1)C2=C(C(=CC=C2)C3=CC4=C(N3)C=CC(=C4)C(=N)N)O"
+},
+{
+  "smiles": "CCCN(CCC)CCC1=C2C=CNC2=CC=C1"
+},
+{
+  "smiles": "COC(=O)C1=CC=CC(=C1)CN2C=CC3=C2C=C(C=C3)C4=CC5=C(C=C4)C=CN5CC6=CC(=CC=C6)C(=O)O"
+},
+{
+  "smiles": "CC1(C2=C(C=CC(=C2)C3=NNC(=O)SC3)NC1=O)SC"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=CN2CC3=CC=C(C=C3)C(=N)N"
+},
+{
+  "smiles": "CN1CCC(=CC1)C2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "CCCN(CCC)C1CCC2=C(C1)C3=C(C=C2)NC=C3C=O"
+},
+{
+  "smiles": "C1CC2=C3C(=CC=C2)NC=C3C1CN"
+},
+{
+  "smiles": "C1=CC=C(C=C1)N2C3=CC=CC=C3C(C2=O)(CCCCC#N)CC4=CC=NC=C4"
+},
+{
+  "smiles": "C1=CC(=CC2=C1C=CN2)C(F)F"
+},
+{
+  "smiles": "CC1=C(C2=C(C=C3CCCC3=C2N1CC4=CC=CC=C4)OCC(=O)O)C(=O)C(=O)N"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CC(C(=O)[O-])O"
+},
+{
+  "smiles": "COC1=CC2=C(C=C1)NC=C2CN3CCC(CC3)(C4=CC=C(C=C4)SC)O"
+},
+{
+  "smiles": "C1C(C2=CC=CC=C2N1)CCO"
+},
+{
+  "smiles": "CC(=O)NC1=CC=C(C=C1)C(C2=CNC3=CC=CC=C32)C(CO)NC(=O)C(Cl)Cl"
+},
+{
+  "smiles": "CCC1=C2C(=CC=C1)C3=C(N2)C(COC3)CC(=O)OCC"
+},
+{
+  "smiles": "C1=CC2=C(C=C1O)NC=C2C=O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CC(=O)CC3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "C1=CC=C(C=C1)CNC(=O)C(=O)C2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "CCN1C2=C(C=C(C=C2)NS(=O)(=O)C3=CC=C(C=C3)Br)C4=C1C=CN=C4"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=CN2.Cl"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)/C=N/O"
+},
+{
+  "smiles": "CCN(CC1=CC=C(C=C1)S(=O)(=O)N2CCNCC2)C3=C4C=CC=C5C4=C(C=C3)NC5=O"
+},
+{
+  "smiles": "C1CN(CCC1NC(=O)C2=CC=CC=C2)CCCC(=O)C3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "CC(=O)N1CCC2C1(NC3=C2C=C(C=C3)OC)O"
+},
+{
+  "smiles": "COC1=CC2=C(C=C1)N3CCNCC3=C2"
+},
+{
+  "smiles": "C1[C@H](N[C@H](C2=C1C3=CC=CC=C3N2)C4=CC=CO4)C(=O)O"
+},
+{
+  "smiles": "C1CN(CCN1CC2=CC(=C(C=C2)Cl)Cl)CC3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "CCCC(=O)C1=C(N(N=C1)C2=NN=C(C=C2)NC(=O)C3=CN(C4=C3C=C(C=C4)Cl)CC(=O)N5CCN(CC5)C)C"
+},
+{
+  "smiles": "CC1(C2=C(C3=CC=CC=C3C(=O)C2=O)NC1=O)C"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=C3C2=NC4=CC=CC=C43"
+},
+{
+  "smiles": "C1=CC2=C(C(=C1)C(=O)O)NC3=C2OC4=C3C=CC(=C4)C(F)(F)F"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C(CC(=O)C3=C(C=C(C=C3)F)F)C(=O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=O)C3=C(C2=O)C(=C4C(=C3N)C=CN4)N"
+},
+{
+  "smiles": "CC1=C(C2=C(N1C)C(=O)C=C(C2=O)OC)COC3=CC=C(C=C3)[N+](=O)[O-]"
+},
+{
+  "smiles": "C1CC(C1)N(CCCC2=CNC3=C2C=C(C=C3)F)C4CC5=C(C=CC(=C5OC4)F)C(=O)N"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)C3=C(C(=O)N(C3=O)C)NCCC4=CC=C(C=C4)F"
+},
+{
+  "smiles": "C1=CC=C(C=C1)NN=CC2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "C1CC1C(C(F)(F)F)NC2=NC=C(C3=C2C4=C(N3)C=C(C=C4)C5=CN=C(N=C5)N)C(=O)N"
+},
+{
+  "smiles": "CC1=CC(=C(C(=C1)Br)O)C2=CC3=C(N2)C=CC(=C3)C(=N)N"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CC(=O)OC3C(C(C(C(C3O)O)O)O)O"
+},
+{
+  "smiles": "C1=CC(=CC=C1C(=O)C2=C(C3=C(N2)C=C(C=C3)Cl)CC(=O)O)Cl"
+},
+{
+  "smiles": "C1CN(CCC1CC2=CC=CC=C2)C(=O)C3=CC4=C(N3)C=C(C=C4)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C3=CC=CC=C3C4=C2NC(=N4)C5=CNC6=C5C=C(C=C6)Br"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=C(N2)N3C=CC=C3"
+},
+{
+  "smiles": "CC1=CC2=C(C=CC=C2N1)CN(C3=C(C=C(C=C3)F)C)C(=O)C4=C(C=NC=C4)C"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2CCCOC3=CC=CC=C3Cl)C#N"
+},
+{
+  "smiles": "CC1(C2=C(C=CC(=C2)C3=CC(=C(C=C3)F)Cl)N(C1=O)C4=NC=NN4)CC5=CN=CN=C5"
+},
+{
+  "smiles": "C1C2C(C3=CC=CC=C31)NC4=CC=CC=C24"
+},
+{
+  "smiles": "CCCN(CCC)CCC1=CC2=C(C=C1)C=CN2"
+},
+{
+  "smiles": "C1CNCCN2C1CC3=CC=CC=C32"
+},
+{
+  "smiles": "C1=CC2=C(C=C1N=[N+]=[N-])C(=CN2)CC(=O)O"
+},
+{
+  "smiles": "CC(C)(CC1=CC(=C(C=C1)N=[N+]=[N-])I)NCC(COC2=CC=CC3=C2C=CN3)O"
+},
+{
+  "smiles": "CC1=C(SC=[N+]1C)CCOC(=O)CCC2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "CC(C)(C=C)C1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "CC12CCC3=C(C1=NCC2)C=CC4=C3C=CC(=C4)O"
+},
+{
+  "smiles": "C1=CC(=O)C2=C(C1=O)C=CN2"
+},
+{
+  "smiles": "CC1=COC2=C(C=C3C(=C12)[C@H](CN3)CCl)O"
+},
+{
+  "smiles": "COC1=CC=C(C=C1)C2=C(NC3=CC=CC=C32)C4=CC=C(C=C4)S(=O)(=O)N"
+},
+{
+  "smiles": "C1=CC=C(C=C1)NC(=O)NC2=CC3=C(C=C2)/C(=C/C4=CC=CN4)/C(=O)N3"
+},
+{
+  "smiles": "CCOC(=O)C1=CNC2=C1C=C(C=C2)O"
+},
+{
+  "smiles": "CC(C)(C)C(C(=O)OC)NC(=O)C1=CN(C2=CC=CC=C21)CC3CCCCC3"
+},
+{
+  "smiles": "C1CNCCN2C1=CC3=CC=CC=C32"
+},
+{
+  "smiles": "COC1=CC2=C(CN(CC2)CCCC3=CNC4=C3C=C(C=C4)F)C=C1"
+},
+{
+  "smiles": "C1COCCN1CC2=CNC(=C2)C=C3C4=C(C=CC(=C4)CN5C(=O)CSC5=O)NC3=O"
+},
+{
+  "smiles": "CCCCCCCCC1=CC=C(C=C1)OCC(=O)CN2C=CC3=C2C=CC(=C3)C(=O)O"
+},
+{
+  "smiles": "CC(C)N1C2=C(C(=O)CCC2)C3=C1C4=C(C3=O)C(=CC=C4)N"
+},
+{
+  "smiles": "CN(C)CCC1=CNC2=C1C=C(C=C2)NS(=O)(=O)C3=CC4=C(C=C3)C(=CC=C4)Cl"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)C(C3=CC=CC=C3Cl)NC4=CC=C(C=C4)Cl"
+},
+{
+  "smiles": "COC1=CC2=C(C=C1)NC=C2CCNCC3COC4=CC=CC=C4O3"
+},
+{
+  "smiles": "CC1=C(SC=[N+]1CC2=CN=C(N=C2N)C)CCOC(=O)CCC3=CNC4=CC=CC=C43.[Cl-]"
+},
+{
+  "smiles": "COC1=CC2=C(C=C1)C3=C(N2)C=NCC3"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C3=C(N2)C(=O)N(N=N3)N"
+},
+{
+  "smiles": "C1CN(CCC1CC2=CC=CC=C2)CC(=O)C3=CNC4=C3C=CC(=C4)O"
+},
+{
+  "smiles": "CC1=CC2=C(C=C1)C(=C(N2)CC(=O)N)SC3=CC(=CC(=C3)Cl)Cl"
+},
+{
+  "smiles": "CC1=CC2=C(C=C1)C(=C(N2)CCC(=O)N)SC3=CC(=CC(=C3)Cl)Cl"
+},
+{
+  "smiles": "CCCCCCCCCCCCNC(=O)C1=CC(=CC=C1)NC(=O)C2=CC3=CC=CC=C3N2"
+},
+{
+  "smiles": "CC(CCC1=CC=CC=C1)NC(=O)CCC(=O)NNC(=O)C2=CC3=C(N2)C=CC(=C3)OC4=CC=CC=C4"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CCOC(=O)CCCCO"
+},
+{
+  "smiles": "C1=CC2=CC3=C(N2C=C1)C(=O)C=CC3=O"
+},
+{
+  "smiles": "CN(C)C(=[N+](C)C)SC1=CNC2=CC=CC=C21.[N+](=O)([O-])[O-]"
+},
+{
+  "smiles": "CC1=CC2=C(N1)C=CC(=C2)NC3=NC(=NC=C3)NC4=CC5=C(C=C4)NC(=C5)C"
+},
+{
+  "smiles": "CC1=CC2=C(C=C1)NC(=C2)C(=O)N3CCC(CC3)CC(C)(C)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2[C@H]3[C@@H]([C@H]([C@@H]([C@H](O3)CO)O)O)O)CC(=O)O"
+},
+{
+  "smiles": "COC1=CC=CC=C1OCCNCC(COC2=CC=CC3=C2C=CN3)O"
+},
+{
+  "smiles": "COC1=C2C(=C(C3=C1C=CN3)OC)C(=O)C4=CC=CC=C4C2=O"
+},
+{
+  "smiles": "C1=CC=C(C=C1)/C=N/N2C(=O)C3=C(C4=CC=CC=C4N3)N=N2"
+},
+{
+  "smiles": "CCCCNC(=O)C1=CC2=CC=CC=C2N1"
+},
+{
+  "smiles": "C1=CC=NC(=C1)C2=CC=CC3=C2NC=C3"
+},
+{
+  "smiles": "C1=CC(=CC=C1C(CO)O)NC(=O)C2=CC3=C(N2)C=CC(=C3)Cl"
+},
+{
+  "smiles": "CN(C)CCCNC(=O)C1=CC2=CC=CC=C2N1"
+},
+{
+  "smiles": "CCCCCNC1=C(C(=O)NC1=O)C2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "COC(=O)C1=CC2=C(C=C(C=C2N1O)C3=CC=CC=C3)C(F)(F)F"
+},
+{
+  "smiles": "C1CN=C2C1C3CC=CC=C3N2"
+},
+{
+  "smiles": "C1CC2=CC=CC=C2NC1C3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "CCOC(=O)C(=O)C1=CNC2=C1C=C(C=C2)O"
+},
+{
+  "smiles": "COC1=CC2=C(C=C1)NC=C2CCCCCCCCCCO"
+},
+{
+  "smiles": "C1CN(CCC12CN(C(=O)O2)CC3=CC=CC=C3)CCC4=CNC5=C4C=C(C=C5)F"
+},
+{
+  "smiles": "CCCN(C1=CC2=C(C=C1)C=CN2)C(=O)C(C)C3=CC(=CC=C3)C(=O)C4=CC=CC=C4"
+},
+{
+  "smiles": "CCCN(C1=CC2=C(C=C1)NC=C2)C(=O)C(C)C3=CC(=CC=C3)C(=O)C4=CC=CC=C4"
+},
+{
+  "smiles": "CC(C(=O)OCCC1=CNC2=CC=CC=C21)O"
+},
+{
+  "smiles": "C1=CC=C(C=C1)OC2=CC=C(C=C2)OCC(=O)CN3C=CC4=C3C=CC(=C4)C(=O)O"
+},
+{
+  "smiles": "CC1COCCN1C2=NC(=NC(=C2)C3(CC3)S(=O)(=O)C)C4=C5C=CNC5=CC=C4"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=C3N2C(=O)NC=C3"
+},
+{
+  "smiles": "CCC1=C2C(=CC=C1)C(=CN2)CC3=CC4=CC=CC=C4N=C3C"
+},
+{
+  "smiles": "C[C@@H](C1=CC=C(C=C1)[N+](=O)[O-])NC(=O)C2=CC3=C(C=C2)N(C=C3)CC4=CC=C(C=C4)C5=CC=CC=C5C(=O)O"
+},
+{
+  "smiles": "CC1=CN=C(C=C1C2=C(NC3=C2C=C(C=C3NS(=O)(=O)C)C(C)(C)C)C)F"
+},
+{
+  "smiles": "CC1(CCC(CC1)NC(=O)C2=CC3=C(N2)C=C(C=C3Cl)Cl)C"
+},
+{
+  "smiles": "C1=CC=C(C=C1)C2=C(C(=CC=C2)C3=CC4=CC(=C(C=C4N3)Cl)C(=N)N)O"
+},
+{
+  "smiles": "COC1=CC(=CC(=C1OC)OC)[Se]C2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "C1CCC2=C(C1)C=C(N2)C3=CC=CC=C3"
+},
+{
+  "smiles": "C1CC2C(=NC3=CC=CC=C23)CNC1"
+},
+{
+  "smiles": "CCCCCCCCC1=CC=C(C=C1)OCC(=O)CN2C=C(C3=C2C=CC(=C3)C(=O)O)C(=O)CCCCC(=O)O"
+},
+{
+  "smiles": "CCCCCCCCC1=CC=C(C=C1)OCC(=O)CN2C=C(C3=C2C=CC(=C3)C(=O)O)C4=NC(=NO4)C"
+},
+{
+  "smiles": "C1=CC2=C(C=CN2)C=C1C(=O)NC3=CC(=C(C=C3)Cl)Cl"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CCCC(=O)NO"
+},
+{
+  "smiles": "C1=CNC2=C(C=C(C=C21)C3=C(C4=NC=C(N4C=C3)CC(F)(F)F)Cl)Cl"
+},
+{
+  "smiles": "CC1=CC(=C(C(=C1)C)CC2=CNC3=CC=CC=C32)C"
+},
+{
+  "smiles": "COCCNC1=NC=CC(=N1)C2CCCN(C2)CCC3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CC3=CC=C(C=C3)O"
+},
+{
+  "smiles": "CN1C(=NOC1=O)C2=CC3=C(C=C2)C(=C(N3CC(=O)N(C)C)C4=CC(=CC=C4)C(=O)N(C)C)C5CCCCC5"
+},
+{
+  "smiles": "CC1=C(C(=C(C2=C1OC(CC2)(C)CCCC(C)CCCC(C)CCCC(C)C)C)OC(=O)C(CN(C(C(=O)C(CCC(=O)O)N)C(=O)O)C(=O)C(CS)N)C(=O)NCCC3=CNC4=CC=CC=C43)C.[Na+]"
+},
+{
+  "smiles": "CNC1CCCC(C1)C2=CNC3=C2C=C(C=C3)N=C(C4=CC=CS4)N"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CCCC(=O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CC(=O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=C(N2)O)C3=NC4=CC=CC=C4C3=O"
+},
+{
+  "smiles": "C1CN(CCC1C2=CN(C3=C2C=C(C=C3)Cl)C4=CC=C(C=C4)F)CCN5CCNC5=O"
+},
+{
+  "smiles": "CN(C)CCCN1C=C(C2=CC=CC=C21)C3=C(C(=O)NC3=O)C4=CNC5=CC=CC=C54"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C[C@@H](C(=O)O)O"
+},
+{
+  "smiles": "B(C1=CC2=CC=CC=C2N1C(=O)OC(C)(C)C)(O)O"
+},
+{
+  "smiles": "C1CNCC=C1C2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "CSC(CNC(=O)C1=CNC2=CC=CC=C21)(C3=CNC4=CC=CC=C43)O"
+},
+{
+  "smiles": "CC1=C2C3=CC=CC=C3NC2=CC(=N1)N.CC(=O)O"
+},
+{
+  "smiles": "CC1=C2C(=C(N=C1N)C)C3=CC=CC=C3N2.CC(=O)O"
+},
+{
+  "smiles": "C1=CC2=C(C=CN2)C=C1CN"
+},
+{
+  "smiles": "CC(CC1=CNC2=C1C=C(C=C2)OCC3=CC=CS3)N.Cl"
+},
+{
+  "smiles": "CC1=CC2=C(C=C1)NC3=C2CNCC3.Cl"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CC(=O)N"
+},
+{
+  "smiles": "COC(=O)CC1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "CN(C)CCCN1C=C(C2=C1C=CC(=C2)OC)C3=C(C(=O)NC3=O)C4=CNC5=CC=CC=C54"
+},
+{
+  "smiles": "CN(C)CCC(=O)C1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "C1=CC=C(C=C1)N=NC2=C(NC3=CC=CC=C32)O"
+},
+{
+  "smiles": "CN1CCC[C@@H]1CC2=CNC3=C2C=C(C=C3)/C=C/S(=O)(=O)C4=CC=CC=C4"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=C(N2)C3=CC=C(C=C3)N"
+},
+{
+  "smiles": "CC1(C(=[N+](C2=C1C3=CC=CC=C3C=C2)CCCCS(=O)(=O)[O-])/C=C/C=C/C=C/C=C\\\\4/C(C5=C(N4CCCCS(=O)(=O)[O-])C=CC6=CC=CC=C65)(C)C)C"
+},
+{
+  "smiles": "CC1(C2=C(C3=CC=CC=C3C=C2)[N+](=C1/C=C/C4=C(/C(=C/C=C/5\\\\C(C6=C(N5C)C7=CC=CC=C7C=C6)(C)C)/CC4)N(C8=CC=CC=C8)C9=CC=CC=C9)C)C.C(F)(F)(F)S(=O)(=O)[N-]S(=O)(=O)C(F)(F)F"
+},
+{
+  "smiles": "CC(C)(CC1=CNC2=CC=CC=C21)N"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=C(N2)O)N=NC(=S)N"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=O)N(C2=O)CCC3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2C3=C(C=C(C=N3)C(F)(F)F)Cl)CC(=O)O"
+},
+{
+  "smiles": "COC(=O)C1=C(C2=CC=CC=C2N1)/C=C/3\\\\C4=CC=CC=C4NC3=O"
+},
+{
+  "smiles": "CN1C=C(C2=CC=CC=C21)C3=C(C(=O)NC3=O)C4=CN(C5=CC=CC=C54)CCCO"
+},
+{
+  "smiles": "C1C[C@@H](N(C1)C(=O)OCC2=CC=CC=C2)C(=O)C3=CNC4=C3C=C(C=C4)Br"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CC3=C(C4=CC=CC=C4N3)C[C@@H](C(=O)O)N"
+},
+{
+  "smiles": "COC1=CC2=C(C=C1)NC=C2CCN.Cl"
+},
+{
+  "smiles": "CN1C2=CC=CC=C2C3=NNC(=S)N=C31"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C3=NNC(=S)N=C3N2CC(=O)O"
+},
+{
+  "smiles": "CC1=C(C2=C(N1)C=CC(=C2)OC)CCN(C)C"
+},
+{
+  "smiles": "C1CNCCC1C2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)NC(C1=CNC2=CC=CC=C21)C(=O)O"
+},
+{
+  "smiles": "COC(=O)[C@H]1CC2=C([C@H](N1)C3=CC4=C(C=C3)OCO4)NC5=CC=CC=C25.Cl"
+},
+{
+  "smiles": "C1C(NC(C2=C1C3=CC=CC=C3N2)CC4=CNC5=CC=CC=C54)C(=O)O"
+},
+{
+  "smiles": "C1CN(CCN1CC(COC2=CC=CC3=C2C=C(N3)C#N)O)C(C4=CC=CC=C4)C5=CC=CC=C5"
+},
+{
+  "smiles": "CCN(CC)CC1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "B(C1=CC2=C(C=C1)N(C=C2)[Si](C)(C)C(C)(C)C)(O)O"
+},
+{
+  "smiles": "C1CNCCC1N2C(=O)CC3=CC=CC=C32"
+},
+{
+  "smiles": "B(C1=CC2=C(C=C1)C=CN2[Si](C)(C)C(C)(C)C)(O)O"
+},
+{
+  "smiles": "CC(=O)N1C=CC2=CC=CC=C21"
+},
+{
+  "smiles": "CN1C=C(C2=CC=CC=C21)C3=C(C(=O)NC3=O)C4=C5C[C@H](CCN5C6=CC=CC=C64)CN(C)C"
+},
+{
+  "smiles": "C1=CC2=C(C=C1C#N)C(=CN2)CCN.Cl"
+},
+{
+  "smiles": "CN1C=C(C2=CC=CC=C21)C3=C(C(=O)NC3=O)C4=CNC5=CC=CC=C54"
+},
+{
+  "smiles": "CN1C=C(C2=CC=CC=C21)C3=C(C(=O)NC3=O)C4=CN(C5=C4C=CC(=C5)[N+](=O)[O-])C"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C(C3=CC=C(C=C3)Cl)C4=CNC5=CC=CC=C54"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C[C@@H](C(=O)O)NC(=O)CC3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "C1CCN(CC1)CC(CN2C=C(C3=CC=CC=C32)/C=C/C(=O)C4=CC=CS4)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=C(N2)C(=O)C3=CC4=C(N3)C=CC(=C4)O"
+},
+{
+  "smiles": "C1=CC=C(C=C1)CCN2C(=C(C(=O)NC2=O)C(=O)/C=C/C3=CNC4=CC=CC=C43)O"
+},
+{
+  "smiles": "C1CCN(CC1)CCC(=O)N2CCC3=C(C2C4=CN=CC=C4)NC5=CC=CC=C35"
+},
+{
+  "smiles": "C1CCC2(C1)C3=CC=CC=C3NC2=O"
+},
+{
+  "smiles": "C1C(=C2C3=C(C14C5=CC=CC=C5NC4=O)C=CC=C3NC2=O)C(=O)O"
+},
+{
+  "smiles": "C1CCCN(CC1)C(=O)CN2C=C(C3=CC=CC=C32)C=O"
+},
+{
+  "smiles": "B(C1=C2C=CNC2=CC=C1)(O)O"
+},
+{
+  "smiles": "B(C1=CC2=C(C=C1)C=CN2)(O)O"
+},
+{
+  "smiles": "B(C1=CN(C2=CC=CC=C12)S(=O)(=O)C3=CC=CC=C3)(O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2C3=C(C=C(C=N3)C(F)(F)F)Cl)CC(=O)NN"
+},
+{
+  "smiles": "CC1=CC=C(C=C1)S(=O)(=O)N2C=CC3=C2CCCC3=O"
+},
+{
+  "smiles": "CCCC1=C(C=CC2=C1C=CC(=C2)C(=O)C3=CC=CC=C3)OCCCOC4=CC5=C(C=C4)N(C=C5)CC(=O)O"
+},
+{
+  "smiles": "COC(=O)C(C1=CNC2=CC=CC=C21)(C(F)(F)F)NS(=O)(=O)C3=CC=CC=C3"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)NC(CC1=CNC2=CC=CC=C21)C(=O)NC(CC3=CNC4=CC=CC=C43)C(=O)NC(CC5=CNC6=CC=CC=C65)C(=O)NC(CC7=CNC8=CC=CC=C87)C(=O)NC(CC9=CNC1=CC=CC=C19)C(=O)NC(CC1=CNC2=CC=CC=C21)C(=O)NC(CC1=CNC2=CC=CC=C21)C(=O)NC(CC1=CNC2=CC=CC=C21)C(=O)OC"
+},
+{
+  "smiles": "C1CN(CCN1CCCCC2=CNC3=C2C=C(C=C3)C#N)C4=CC5=C(C=C4)OC(=C5)C(=O)N.Cl"
+},
+{
+  "smiles": "B(C1=CC2=C(N1C(=O)OC(C)(C)C)C=CC(=C2)O[Si](C)(C)C(C)(C)C)(O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C3=C(N2)C(=O)C=CS3"
+},
+{
+  "smiles": "B1(OC(C(O1)(C)C)(C)C)C2=CN(C3=CC=CC=C23)C(=O)OC(C)(C)C"
+},
+{
+  "smiles": "[2H]C1=C(C(=C2C(=C1[2H])C(=C(N2)[2H])CC(=O)O)[2H])[2H]"
+},
+{
+  "smiles": "CC1(C2=CC=CC=C2N(C13C=NC4=C(O3)C=C(C5=CC=CC=C54)N6CCOCC6)C)C"
+},
+{
+  "smiles": "C1COC2(O1)C3=CC=CC=C3N(C2=O)CCCN4C5=CC=CC=C5C6(C4=O)OCCO6"
+},
+{
+  "smiles": "CC1CCN(CC1)CC2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "C1CN(CCC2=C1C3=CC=CC=C3N2)CCCC(=O)C4=CC=C(C=C4)F"
+},
+{
+  "smiles": "CC(CC1=CC2=C(C=C1)C=CN2)N"
+},
+{
+  "smiles": "C1CCN(CC1)CCC2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "C1CC2C3=C(C1)C=CC=C3NC2=O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=O)C(=O)N2CO"
+},
+{
+  "smiles": "C1C(O1)COC2=CC=CC3=C2C=CN3"
+},
+{
+  "smiles": "C1=CC=C(C=C1)COC2=CC=CC3=C2NC=C3"
+},
+{
+  "smiles": "CNCC1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "CC12CN3CC(C1=O)(CN(C2)C3C4=CNC5=CC=CC=C54)C"
+},
+{
+  "smiles": "COC1=CC=C(C=C1)S(=O)(=O)NC2=CC=CC3=C2NC(=C3)C(=O)O"
+},
+{
+  "smiles": "CCN(CC)CCN1C=CC2=CC=CC=C21"
+},
+{
+  "smiles": "CC1=CC2=C(C=C1C)NC(=O)C2=O"
+},
+{
+  "smiles": "C1=CC=C(C=C1)CCN2C3=CC=CC=C3C4=NNC(=S)N=C42"
+},
+{
+  "smiles": "COC(=O)C1=CC2=C(C=C1)NC=C2"
+},
+{
+  "smiles": "CC1(C2=CC=CC=C2N(C13C=NC4=C(O3)C=C(C5=CC=CC=C54)N6CCC7=CC=CC=C76)C)C"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)N1CCC2=C(C1)C3=CC=CC=C3N2"
+},
+{
+  "smiles": "CC1(C(=[N+](C2=C1C3=CC=CC=C3C=C2)C)C=CC=C4C(C5=C(N4C)C=CC6=CC=CC=C65)(C)CC7=CC=CC=C7)CC8=CC=CC=C8.F[P-](F)(F)(F)(F)F"
+},
+{
+  "smiles": "CN1C2=CC=CC=C2C=C1CN(C)C(=O)/C=C/C3=CN=C(C=C3)N"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)OP(=O)([O-])[O-].[Na+].[Na+]"
+},
+{
+  "smiles": "CC(C)OC1=CC=CC(=C1)N2C(=NC3=CC=CC=C3C2=O)CCC4=CNC5=C4C=C(C=C5)Br"
+},
+{
+  "smiles": "CC1=C(NC2=C1C=C(C=C2)OCC3=CC=CC=C3)C4=CC=C(C=C4)OCC5=CC=CC=C5"
+},
+{
+  "smiles": "CC1(C2=CC=CC=C2N(C13C=NC4=C(O3)C=CC5=CC=CC=C54)C)C"
+},
+{
+  "smiles": "CN(C)S(=O)(=O)C1=CC2=C(C=C1)NC(=O)C2=CC3=CC4=C(N3)CCCC4"
+},
+{
+  "smiles": "CC1=C(C2=C(N1)C=CC(=C2)OC)CC(=O)OC"
+},
+{
+  "smiles": "CNCCC1=CNC2=C1C=C(C=C2)O.C(=O)(C(=O)O)O"
+},
+{
+  "smiles": "C=C(C1=CN(C2=CC=CC=C21)CC3=C(C=C(C=C3)Cl)Cl)C4=CN(C5=CC=CC=C54)CC6=C(C=C(C=C6)Cl)Cl"
+},
+{
+  "smiles": "CC1=CC=CC=C1OCCN2C=C(C3=CC=CC=C32)/C=C/4\\\\C5=C(C=C(C=C5)Cl)NC4=O"
+},
+{
+  "smiles": "CCOC(=O)C(=CC1=CNC2=CC=CC=C21)C(=O)OCC"
+},
+{
+  "smiles": "C=CCN1C2=CC=CC=C2C3=NNC(=S)N=C31"
+},
+{
+  "smiles": "C=CCN(CC=C)CC1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "CCCN1C2=CC=CC=C2C3=NNC(=S)N=C31"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C3=C(N2)N=C(N=N3)SCC(=O)O"
+},
+{
+  "smiles": "CC(C)(C)C1=CC=C(C=C1)OCCN2C=C(C3=CC=CC=C32)/C=C/4\\\\C5=C(C=C(C=C5)Cl)NC4=O"
+},
+{
+  "smiles": "C1=CC(=C2C=CNC2=C1)CN"
+},
+{
+  "smiles": "C1CCN(CC1)CCSC2=NC3=C(C4=CC=CC=C4N3)N=N2"
+},
+{
+  "smiles": "C1=CC=C(C(=C1)CN2C=C(C3=CC=CC=C32)/C=C/4\\\\C5=CC=CC=C5NC4=O)Cl"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)/C(=C\\\\C3=CN(C4=CC=CC=C43)CC5=CC=C(C=C5)Cl)/C(=O)N2"
+},
+{
+  "smiles": "C1=CC=C(C=C1)OCCN2C=C(C3=CC=CC=C32)/C=C/4\\\\C5=CC=CC=C5NC4=O"
+},
+{
+  "smiles": "CC1CCCCN1C(=O)CN2C=C(C3=C2C=CC(=C3)Br)/C=C/4\\\\C5=CC=CC=C5NC4=O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2CCOC3=CC=CC=C3Cl)/C=C/4\\\\C5=C(C=C(C=C5)Cl)NC4=O"
+},
+{
+  "smiles": "COC(=O)C1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "CS(=O)(=O)C1=C2C(=CC(=C1)F)C=C(N2)C(=O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2C3=C(C=C(C=N3)C(F)(F)F)Cl)CC#N"
+},
+{
+  "smiles": "CNS(=O)(=O)CC1=CC2=C(C=C1)NC(=C2CCN(C)C)CC3=CC4=C(C=C3)NC=C4CCN(C)C"
+},
+{
+  "smiles": "CN1CCN(CC1)CC(CN2C=C(C3=CC=CC=C32)/C=C/C(=O)C4=CC(=C(C=C4)OC)OC)O"
+},
+{
+  "smiles": "CC1=C(C=C(C=C1)OCCN2C=C(C3=CC=CC=C32)/C=C/4\\\\C5=C(C=C(C=C5)Cl)NC4=O)C"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2CCOC3=CC=CC=C3F)/C=C/4\\\\C5=C(C=C(C=C5)Cl)NC4=O"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)C(C3=CC=CC=N3)C4=C(NC5=CC=CC=C54)C"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)N1C2=CC=CC=C2C=C1C(=O)OC"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=C(N2)O)N=NC3=CC=C(C=C3)[N+](=O)[O-]"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)/C(=C\\\\C3=CN(C4=CC=CC=C43)CC5=CC=C(C=C5)F)/C(=O)N2"
+},
+{
+  "smiles": "CCN(CC)C(=O)CN1C=C(C2=CC=CC=C21)/C=C/3\\\\C4=CC=CC=C4NC3=O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)/C(=C\\\\C3=CN(C4=CC=CC=C43)CCOC5=CC=C(C=C5)Cl)/C(=O)N2"
+},
+{
+  "smiles": "CC1CCCCN1C(=O)CN2C=C(C3=CC=CC=C32)/C=C/4\\\\C5=CC=CC=C5N(C4=O)C"
+},
+{
+  "smiles": "CCC1(C2=C(C3=CC=CC=C3N2C=C(O1)C4=CC=CC=C4)C)/C(=C\\\\5/C6=C(C7=CC=CC=C7N6C=C(O5)C8=CC=CC=C8)C)/C"
+},
+{
+  "smiles": "C[C@@]1(C(=O)C2=C(N1)C(=O)C=C3[C@@]24C[C@@H]4CN3C(=O)C5=CC6=CC(=C(C(=C6N5)OC)OC)OC)C(=O)OC"
+},
+{
+  "smiles": "C1=CC2=C(C=C1Cl)C(=CN2)CCN.Cl"
+},
+{
+  "smiles": "C1CCC2(CC1)C3=C(C=CC(=C3)Br)NC2=O"
+},
+{
+  "smiles": "B(C1=CC2=C(N1C(=O)OC(C)(C)C)C(=CC=C2)OC)(O)O"
+},
+{
+  "smiles": "C1COCCC12C3=C(C=CC(=C3)Br)NC2=O"
+},
+{
+  "smiles": "CN1C2=CC=CC=C2C=C1C3=C(C(=O)NC3=O)C4=C5CC(CCN5C6=CC=CC=C64)CN.Cl"
+},
+{
+  "smiles": "COC(=O)[C@H](CC1=CNC2=CC=CC=C21)NC(=O)[C@@H]3CCCN3C(=O)C(=O)C4=CN(C5=CC=CC=C54)CC6=CC=C(C=C6)CN7C=C(C8=CC=CC=C87)C(=O)C(=O)N9CCCC9C(=O)N[C@@H](CC1=CNC2=CC=CC=C21)C(=O)OC"
+},
+{
+  "smiles": "C1C[C@H](N(C1)C(=O)C(=O)C2=CN(C3=CC=CC=C32)CCCN4C=C(C5=CC=CC=C54)C(=O)C(=O)N6CCC[C@H]6C(=O)N[C@@H](CC7=CNC8=CC=CC=C87)C(=O)O)C(=O)N[C@@H](CC9=CNC1=CC=CC=C19)C(=O)O"
+},
+{
+  "smiles": "COC(=O)C(CC1=CNC2=CC=CC=C21)NC(=O)C(=O)C3=CN(C4=CC=CC=C43)CC5=CC=C(C=C5)CN6C=C(C7=CC=CC=C76)C(=O)C(=O)NC(CC8=CNC9=CC=CC=C98)C(=O)OC"
+},
+{
+  "smiles": "C1C[C@H](N(C1)C(=O)C(=O)C2=CN(C3=CC=CC=C32)CC4=CC=C(C=C4)CN5C=C(C6=CC=CC=C65)C(=O)C(=O)N7CCCC7C(=O)N[C@@H](CC8=CNC9=CC=CC=C98)C(=O)O)C(=O)N[C@@H](CC1=CNC2=CC=CC=C21)C(=O)O"
+},
+{
+  "smiles": "[B-](F)(F)(F)F.CC1(C2=C(C3=CC=CC=C3C=C2)[N+](=C1/C=C/C4=C(/C(=C/C=C/5\\\\C(C6=C(N5C)C7=CC=CC=C7C=C6)(C)C)/CC4)N(C8=CC=CC=C8)C9=CC=CC=C9)C)C"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)CCN"
+},
+{
+  "smiles": "CN(C)C(=O)C(=O)C1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C[C@H](C(=O)O)O"
+},
+{
+  "smiles": "C1CCN(CC1)CN2C=C(C3=CC=CC=C32)CC4=CN(C5=CC=CC=C54)CN6CCCCC6"
+},
+{
+  "smiles": "C1=CC2=C(C=C1O)C(=CN2)CCO"
+},
+{
+  "smiles": "CC(=O)CC1(C2=CC=CC=C2NC1=O)O"
+},
+{
+  "smiles": "C1=CC=C(C=C1)C2=C(C3=CC=CC=C3N2)N=NC4=CC(=C(C=C4Cl)Cl)Cl"
+},
+{
+  "smiles": "CNC[C@H](CC1=CNC2=CC=CC=C21)N"
+},
+{
+  "smiles": "CC(=O)C1=CC2=C(C=C1)NC=C2"
+},
+{
+  "smiles": "COC1=CC2=C(C=C1)NC=C2C3CCNCC3"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)C(C3=CC=C(C=C3)[N+](=O)[O-])C4=C(NC5=CC=CC=C54)C"
+},
+{
+  "smiles": "CC(C)C[C@@H](C(=O)O)NC(=O)CC1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "COC1=CC2=C(C=C1)NC(=C2N=O)O"
+},
+{
+  "smiles": "B(C1=CC2=C(N1C(=O)OC(C)(C)C)C=CC(=C2)F)(O)O"
+},
+{
+  "smiles": "CC(=O)N1CCC(CC1)C2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "CC(C)(CC1=CNC2=CC=CC=C21)NCC(COC3=CC=CC=C3C#N)O.Cl"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=C(N2)C3=CC=CC=C3N"
+},
+{
+  "smiles": "C1=CC(=C2C=CNC2=C1)CO"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)NC(CC1=CNC2=CC=CC=C21)C(=O)NC(CC3=CNC4=CC=CC=C43)C(=O)NC(CC5=CNC6=CC=CC=C65)C(=O)NC(CC7=CNC8=CC=CC=C87)C(=O)OC"
+},
+{
+  "smiles": "COC(=O)C1=CC2=C(C=C1)C=CN2"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CCCC(=O)N[C@@H](CC3=CNC4=CC=CC=C43)C(=O)O"
+},
+{
+  "smiles": "B1(OC(C(O1)(C)C)(C)C)C2=CC3=C(C=C2)N(C=C3)C(=O)OC(C)(C)C"
+},
+{
+  "smiles": "B(C1=CC2=C(N1C(=O)OC(C)(C)C)C=CC(=C2)Br)(O)O"
+},
+{
+  "smiles": "C1=CC=C(C=C1)C2=CC=C(C=C2)C3=CC4=CC=CC=C4N3"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C(C(=O)O)N"
+},
+{
+  "smiles": "C1=CC(=CC2=C1C=CN2)C=O"
+},
+{
+  "smiles": "C1C(NC2=CC=CC=C21)CO"
+},
+{
+  "smiles": "CCOC(=O)C1=C(C2=C(N1)C=CC(=C2)OC)N=CN(C)C"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C(C3=CC=NC=C3)C4=CNC5=CC=CC=C54"
+},
+{
+  "smiles": "C1[C@H](C2=C(N1C(=O)C3=CC4=C(N3)C=CC(=C4)NC(=O)C5=CC6=C(N5)C=CC(=C6)N)C=C(C7=CC=CC=C72)O)CCl"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)C(=O)C3=CC=C(C=C3)OC"
+},
+{
+  "smiles": "CNC(=O)CN1C2=C(CCN(C2)CCCC[C@@]34CCCC5=C3C(=CC=C5)NC4=O)C6=CC=CC=C61"
+},
+{
+  "smiles": "COC(=O)[C@H]1CC2=C([C@H](N1C(=O)CCl)C3=CC4=C(C=C3)OCO4)NC5=CC=CC=C25"
+},
+{
+  "smiles": "CCOC(=O)C(=O)C1=C(NC2=CC=CC=C21)CC3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "CCC(C(=O)NCCC1=CNC2=CC=CC=C21)NC(=O)C3=CC4=C(N3C)C=CC(=C4)OC"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=CN2CCO"
+},
+{
+  "smiles": "B(C1=CC2=C(N1C(=O)OC(C)(C)C)C(=CC=C2)F)(O)O"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)N1C=CC2=C1C=CC(=C2)CCN.Cl"
+},
+{
+  "smiles": "B1(OC(C(O1)(C)C)(C)C)C2=CN(C3=CC=CC=C23)S(=O)(=O)C4=CC=C(C=C4)C"
+},
+{
+  "smiles": "B1(OC(C(O1)(C)C)(C)C)C2=CC3=CC=CC=C3N2C(=O)OC(C)(C)C"
+},
+{
+  "smiles": "CN1C=C(N=C1)CN2C=CC3=C2C=C(C=C3)CNCC4=C(C5=CC=CC=C5N4)[C@@H]6C7=C(C=CC(=C7)O)C(=O)N6"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(C(=O)N2)(CC(=O)C3=CC=CO3)O"
+},
+{
+  "smiles": "CC(=O)CCC1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)SCC(=O)O"
+},
+{
+  "smiles": "CCOC(=O)C1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "C1=CC(=CC2=C1C=CN2)C(=O)O"
+},
+{
+  "smiles": "C1=CC=C(C=C1)C2=C(C3=CC=CC=C3N2)C4(C5=CC=CC=C5C(=O)O4)C6=CNC7=CC=CC=C76"
+},
+{
+  "smiles": "COC1=CC2=C(C=C1)NC3=C2CCNC3C(=O)O"
+},
+{
+  "smiles": "C1CCC2=C(CC1)NC3=CC=CC=C23"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=CN2CC(=O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=CN2CCN"
+},
+{
+  "smiles": "C1=CC(=C2C=CNC2=C1)C=O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C(CC(=O)C3=CC=C(C=C3)Br)C(=O)O"
+},
+{
+  "smiles": "COC(=O)C1=C2C=CNC2=CC=C1"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C3=NC4=C(C3=O)C=C(C=C4)Br"
+},
+{
+  "smiles": "CC1=CC2=C(C=C1)NC3=C2CN(CC3)C"
+},
+{
+  "smiles": "C1COCCN1C(=O)C(=O)C2=CN(C3=CC=CC=C32)CC4=CC=C(C=C4)F"
+},
+{
+  "smiles": "C1=CC=C(C=C1)CSC2=NC3=C(C4=CC=CC=C4N3)N=N2"
+},
+{
+  "smiles": "CC(CCCC(C)(C)O)CC(N1C=CC2=CC=CC=C21)N3C=CC4=CC=CC=C43"
+},
+{
+  "smiles": "C1COCCN1C(=O)C(=O)C2=CN(C3=CC=CC=C32)CC4=CC=CC=C4Cl"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C/C=N\\\\O"
+},
+{
+  "smiles": "C1COC2(O1)C3=CC=CC=C3NC2=O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CC(=O)OCCOC(=O)CC3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "COC1(CCN(CC1)CCC2=CNC3=C2C=C(C=C3)F)CS(=O)C4=CC=CC=C4"
+},
+{
+  "smiles": "CN1CCC[C@@H]1CC2=CNC3=C2C=C(C=C3)NC4=C(C=CC=N4)[N+](=O)[O-]"
+},
+{
+  "smiles": "CCOC(=O)C1=C2C=CC=CN2C3=C1C=CC(=C3)OCC(=O)NN"
+},
+{
+  "smiles": "COC(=O)C1=C(C2=CC=CC=C2N1)C=C3C(=O)C4=CC=CC=C4C3=O"
+},
+{
+  "smiles": "CCOC(=O)CSC1=NC2=C(C3=CC=CC=C3N2)N=N1"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)NC(CC1=CNC2=CC=CC=C21)C(=O)NC(CC3=CNC4=CC=CC=C43)C(=O)NC(CC5=CNC6=CC=CC=C65)C(=O)NC(CC7=CNC8=CC=CC=C87)C(=O)NC(CC9=CNC1=CC=CC=C19)C(=O)NC(CC1=CNC2=CC=CC=C21)C(=O)OC"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)N1C=CC2=C1C=C(C=C2)C(=O)OC"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CC(=O)N[C@@H](CCC(=O)O)C(=O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CCCC(=O)[O-].[K+]"
+},
+{
+  "smiles": "CC(C)OC(=O)N[C@H]1CC2=C(C1)N(C3=C2C=C(C=C3)C#N)CC4=CC=CC=N4"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)N1CCC2(CC1)C3=C(C=CC(=C3)F)NC2=O"
+},
+{
+  "smiles": "COC1=CC2=C(C=C1)NC(=C2)CN.CS(=O)(=O)O"
+},
+{
+  "smiles": "CS(=O)(=O)O.C1=CC=C2C(=C1)C=CN2CCCN"
+},
+{
+  "smiles": "C1CC(OC1)CNCC2=C3C=CNC3=CC=C2.Cl"
+},
+{
+  "smiles": "CC1=CSC2=C(C=C3C(=C12)[C@@H](CN3C(=O)C4=CC5=C(N4)C=CC(=C5)NC(=O)C6=CC7=C(N6)C=CC(=C7)OCCN8CCCC8)CCl)OC(=O)N(C)CCN(C)C(=O)OCC9=CC=C(C=C9)NC(=O)[C@H](CCCNC(=O)N)NC(=O)[C@H](C(C)C)NC(=O)OCC1C2=CC=CC=C2C2=CC=CC=C12"
+},
+{
+  "smiles": "CN1C(=C(C=N1)C2=CNC3=CC=CC=C32)C(F)(F)F.C1CNCCC1N2C=C(C=N2)C3=CNC4=C3C=CC(=C4)F.C1CN(CCC1N2C=C(C=N2)C3=CNC4=C3C=CC(=C4)F)CCO"
+},
+{
+  "smiles": "CC(C)C1=CC=CC(=C1)C2=CC3=C(N2)C(=CC=C3)C(=O)N.C1=CC=C(C=C1)C2=CC(=CC=C2)C3=CC4=C(N3)C(=CC=C4)C(=O)N.C1=CC(=CC(=C1)C(F)(F)F)C2=CC3=C(N2)C(=CC=C3)C(=O)N.C1=CC(=CC(=C1)F)C2=CC3=C(N2)C(=CC=C3)C(=O)N"
+},
+{
+  "smiles": "CC1=CSC2=C(C=C3C(=C12)[C@@H](CN3C(=O)C4=CC5=C(N4)C=CC(=C5)NC(=O)C6=CC7=C(N6)C=CC(=C7)OCCN8CCCC8)CCl)O.Cl"
+},
+{
+  "smiles": "CN(C)CCC1=CNC2=C1C=C(C=C2)CC3=C(C4=C(N3)C=CC(=C4)CN5C=NC=N5)CCN(C)C.C1=CC=C(C=C1)C(=O)O"
+},
+{
+  "smiles": "CC1=CC=C(C=C1)CN(CC(COC2=CC=CC3=C2C=CN3)O)C(C)(C)C"
+},
+{
+  "smiles": "COCCN1C=CC2=C1C=CC=C2OCC(=O)N3CCC4=C(C3)C5=C(N4)C=CC(=C5)Cl"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C3=C(N2)N=C(N=N3)N"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CC3=C(NC4=CC=CC=C43)Cl)C(=O)N2"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CCCO"
+},
+{
+  "smiles": "C1=CC=C(C=C1)COC2=CC3=C(C=C2)NC=C3C=O"
+},
+{
+  "smiles": "CC1=C(C2=CC(=C(C=C2N1)OC)OC)CCN3CCN(CC3)C4=CC=CC=C4"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=C(N2)C3=C(C4=C(S3)C5=C(C=CC=C5Cl)C=C4)OS(=O)(=O)[O-])OS(=O)(=O)[O-].[Na+].[Na+]"
+},
+{
+  "smiles": "C1=CC2=C(C=C1Cl)C=C(N2)C(=O)O"
+},
+{
+  "smiles": "C1=CC=C(C=C1)COC2=CC=CC3=C2C=CN3"
+},
+{
+  "smiles": "C1CNCC2=C1NC3=CC=CC=C23"
+},
+{
+  "smiles": "CCOC(=O)N1C=CC2=CC=CC=C21"
+},
+{
+  "smiles": "C1=CC=C(C=C1)COC2=CC3=C(C=C2)NC=C3CCO"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=C(N2)C=O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C3(C(=O)N2)NC(=O)NC(=O)N3"
+},
+{
+  "smiles": "CN1CCC2=C(C1)C3=CC=CC=C3N2"
+},
+{
+  "smiles": "COC1=CC=C(C=C1)C(=O)C2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C(=O)CCC(=O)O"
+},
+{
+  "smiles": "C1=CC2=C(C=C1Br)C(=C(N2)O)N=O"
+},
+{
+  "smiles": "COC(=O)C1=CC2=C(N1)C=CC(=C2)S(=O)(=O)C"
+},
+{
+  "smiles": "C1=CC=C(C=C1)S(=O)(=O)N2C=C(C3=CC=CC=C32)C(=O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=C(N2)C3=CC=NC=C3)CCN.Cl"
+},
+{
+  "smiles": "C1=CC=NC(=C1)C2=C(C3=C(N2)C=CC(=C3)Cl)CCN.Cl"
+},
+{
+  "smiles": "C1=CC=NC(=C1)C2=C(C3=C(N2)C=CC(=C3)Br)CCN.Cl"
+},
+{
+  "smiles": "C1=CC2=C(C(=C1)CO)NC=C2"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2C3=C(C=C(C=N3)C(F)(F)F)Cl)C=O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=C(N2)CN"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)N1C=C(C2=CC=CC=C21)CBr"
+},
+{
+  "smiles": "CC(CC1=CNC2=CC=CC=C21)C(=O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CCNC(=O)C(F)(F)F"
+},
+{
+  "smiles": "C1CC[C@H]2[C@H](C1)C[C@H](N2)C(=O)O"
+},
+{
+  "smiles": "CC(=O)C1=CN(C2=CC=CC=C21)CC(=O)NCCC3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "CC(=O)NC1=CC2=C(C=C1)NC(=C2)C(=O)N3CC(C4=C3C=C(C5=CC=CC=C54)N)CCl"
+},
+{
+  "smiles": "C1=CC=C(C=C1)C(C2=CC3=CC=CC=C3N2)(C4=CC5=CC=CC=C5N4S(=O)(=O)C6=CC=CC=C6)NS(=O)(=O)C7=CC=CC=C7"
+},
+{
+  "smiles": "C1CS(=O)(=O)CCN1C(CC2=CNC3=CC=CC=C32)C(=O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C3=CSC(=N3)C4=CNC5=CC=CC=C54"
+},
+{
+  "smiles": "B1(OC(C(O1)(C)C)(C)C)C2=C3C=CN(C3=CC=C2)[Si](C(C)C)(C(C)C)C(C)C"
+},
+{
+  "smiles": "CCOC(=O)/C=C/C1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=C(N2)C3=CC=CC=N3)CCN.Cl"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=C(N2)CC3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)/C=C/[N+](=O)[O-]"
+},
+{
+  "smiles": "CC(C)CC(C(=O)O)NC(=O)CC1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)N1C=C(C2=CC=CC=C21)/C=C/C(=O)OC"
+},
+{
+  "smiles": "B(C1=CN(C2=CC=CC=C12)[Si](C)(C)C(C)(C)C)(O)O"
+},
+{
+  "smiles": "C1=CC(=CC(=C1)OCC(C(F)F)(F)F)CNCCC2=CNC3=C2C=CC(=C3)F"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=C(N2)C(=O)NC3=CC4=C(C=C3)NC(=C4)C(=O)O"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)NC(CC1=CNC2=CC=CC=C21)C(=O)NC(CC3=CNC4=CC=CC=C43)C(=O)NC(CC5=CNC6=CC=CC=C65)C(=O)NC(CC7=CNC8=CC=CC=C87)C(=O)NC(CC9=CNC1=CC=CC=C19)C(=O)OC"
+},
+{
+  "smiles": "C[C@@H](C(=O)NCCC1=CNC2=CC=CC=C21)NC(=O)C3=CC4=CC=CC=C4N3"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=C(N2)C(=O)NCC(=O)NCCC3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "C1CN(CC2=C1NC3=CC=CC=C23)C(=O)CCC4=CNC5=CC=CC=C54"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=C(N2)C(=O)NCCCC(=O)NCCC3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "B(C1=CC2=C(N1C(=O)OC(C)(C)C)C=C(C=C2)O[Si](C)(C)C(C)(C)C)(O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CC(=O)[O-].[K+]"
+},
+{
+  "smiles": "CCC(C(=O)NCCC1=CNC2=CC=CC=C21)NC(=O)C3=CC4=CC=CC=C4N3"
+},
+{
+  "smiles": "COC1=CC=CC2=C1C=C(N2)C(=O)NCCC(=O)NCCC3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "C1CN(CCN1C(=O)CCCC2=CNC3=CC=CC=C32)C(=O)C4=CNC5=CC=CC=C54"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=C(N2)CC(=O)[O-].[Na+]"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)N1CCC2=C(C1)C3=C(N2)C=CC(=C3)C(=O)O"
+},
+{
+  "smiles": "C1=CC=C(C=C1)COC2=CC=CC3=C2NC=C3CC(=O)O"
+},
+{
+  "smiles": "CC(C)C[C@@H](C(=O)O)NC(=O)C1=CC(=C(C=C1)NC(=O)[C@H](CC2=CNC3=CC=CC=C32)NC(=O)CCC(=O)NCCCCCCCCCCOCCNC(=O)CCC(=O)N[C@@H](CC4=CNC5=CC=CC=C54)C(=O)NC6=C(C=C(C=C6)C(=O)N[C@@H](CC(C)C)C(=O)O)OCCC7=CNC8=CC=CC=C87)OCCC9=CNC1=CC=CC=C19"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CCOC3=C(C=CC(=C3)C(=O)N[C@@H](CC4=CNC5=CC=CC=C54)C(=O)O)NC(=O)[C@H](CC(=O)O)NC(=O)CCC(=O)NCCCCCCCCCCOCCNC(=O)CCC(=O)N[C@@H](CC(=O)O)C(=O)NC6=C(C=C(C=C6)C(=O)N[C@@H](CC7=CNC8=CC=CC=C87)C(=O)O)OCCC9=CNC1=CC=CC=C19"
+},
+{
+  "smiles": "C1CC2=C(C1CC(=O)O)N(C3=C2C=C(C=C3Br)F)CC4=CC=C(C=C4)Cl"
+},
+{
+  "smiles": "CC1CC2=C(C3(N1)C4=C(C=CC(=C4)Cl)NC3=O)NC5=CC(=C(C=C25)F)Cl"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)N1C=C(C2=CC=CC=C21)C(C)(C)C#N"
+},
+{
+  "smiles": "B(C1=C2C=CN(C2=CC=C1)[Si](C)(C)C(C)(C)C)(O)O"
+},
+{
+  "smiles": "B1(OC(C(O1)(C)C)(C)C)C2=C(C3=CC=CC=C3N2C(=O)OC(C)(C)C)C"
+},
+{
+  "smiles": "CNC(=O)C1=CC=CC2=C3C(CN(C3=CC(=C21)O)C(=O)C4=CC5=C(N4)C=CC(=C5)NC(=O)C6=CC7=CC=CC=C7N6)CCl"
+},
+{
+  "smiles": "CCC1=C(C(=C(C(=C1CNC2=CC(=CC(=C2)N[C@H](CC3=CNC4=CC=CC=C43)C(=O)O)N[C@@H](CC5=CNC6=CC=CC=C65)C(=O)O)CC)CNC7=CC(=CC(=C7)N[C@H](CC8=CNC9=CC=CC=C98)C(=O)O)N[C@@H](CC1=CNC2=CC=CC=C21)C(=O)O)CC)CNC1=CC(=CC(=C1)N[C@H](CC1=CNC2=CC=CC=C21)C(=O)O)N[C@@H](CC1=CNC2=CC=CC=C21)C(=O)O"
+},
+{
+  "smiles": "CN1C=C(C=N1)C2=CNC3=C2C=CC(=C3)F.C1=CC2=C(C=C1C(F)(F)F)NC=C2C3=CNN=C3.C1=CC2=C(C=C1F)NC=C2C3=CNN=C3.C1=C2C(=CC(=C1F)F)NC=C2C3=CNN=C3"
+},
+{
+  "smiles": "B(C1=CC2=C(N1C(=O)OC(C)(C)C)C=CC(=C2)C(F)(F)F)(O)O"
+},
+{
+  "smiles": "CC(C)C[C@@H](C(=O)O)NC(=O)C1=CC(=C(C=C1)NC(=O)[C@H](CC2=CNC3=CC=CC=C32)NC(=O)CCC(=O)NCCCCCCCCOCCNC(=O)CCC(=O)N[C@@H](CC4=CNC5=CC=CC=C54)C(=O)NC6=C(C=C(C=C6)C(=O)N[C@@H](CC(C)C)C(=O)O)OCCC7=CNC8=CC=CC=C87)OCCC9=CNC1=CC=CC=C19"
+},
+{
+  "smiles": "CC(C)C[C@@H](C(=O)O)NC(=O)C1=CC(=C(C=C1)NC(=O)[C@H](CC2=CNC3=CC=CC=C32)NC(=O)CCC(=O)NCCCCCCCCCCCCOCCNC(=O)CCC(=O)N[C@@H](CC4=CNC5=CC=CC=C54)C(=O)NC6=C(C=C(C=C6)C(=O)N[C@@H](CC(C)C)C(=O)O)OCCC7=CNC8=CC=CC=C87)OCCC9=CNC1=CC=CC=C19"
+},
+{
+  "smiles": "CCS(=O)(=O)C1=CC2=C(C=C1)NC(=C2C3=CC=CC=C3)C(=O)N.CN(C)C1=CC2=C(C=C1)NC(=C2C3=CC=CC=C3)C(=O)N.CS(=O)(=O)C1=CC2=C(C=C1)NC(=C2C3=CC=CC=C3)C(=O)N.C1=CC=C(C=C1)C2=C(NC3=C2C=C(C=C3)C(F)(F)F)C(=O)N"
+},
+{
+  "smiles": "CC(C)(C)[C@@H](C(=O)OC)NC(=O)C1=CN(C2=CC=CC=C21)CCCCCF"
+},
+{
+  "smiles": "CC1=CC=C(C=C1)N=C2C3=CC=CC=C3NC2=O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C3=C(N2C4=CC=C(C=C4)CC5=CC=C(C=C5)N6C7=CC=CC(=C7C8=C6C=NC=C8)C9=NC=CC1=C9C2=CC=CC=C2N1C1=CC=C(C=C1)C(C1=CC=C(C=C1)N1C2=C(C=NC=C2)C2=CC=CC=C21)(C(F)(F)F)C(F)(F)F)C=NC=C3"
+},
+{
+  "smiles": "COC(=O)[C@H](CC1=CNC2=CC=CC=C21)NC(=O)C(=O)C3=CN(C4=CC=CC=C43)CCCN5C=C(C6=CC=CC=C65)C(=O)C(=O)N[C@@H](CC7=CNC8=CC=CC=C87)C(=O)OC"
+},
+{
+  "smiles": "COC(=O)[C@H](CC1=CNC2=CC=CC=C21)NC(=O)[C@@H]3CCCN3C(=O)C(=O)C4=CN(C5=CC=CC=C54)CCCN6C=C(C7=CC=CC=C76)C(=O)C(=O)N8CCC[C@H]8C(=O)N[C@@H](CC9=CNC1=CC=CC=C19)C(=O)OC"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C[C@@H](C(=O)O)NC(=O)C(=O)C3=CN(C4=CC=CC=C43)CCCN5C=C(C6=CC=CC=C65)C(=O)C(=O)N[C@@H](CC7=CNC8=CC=CC=C87)C(=O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CCOC3=C(C=CC(=C3)C(=O)N[C@@H](CC4=CNC5=CC=CC=C54)C(=O)O)NC(=O)CCC(=O)NCCOCCOCCOCCNC(=O)CCC(=O)NC6=C(C=C(C=C6)C(=O)N[C@@H](CC7=CNC8=CC=CC=C87)C(=O)O)OCCC9=CNC1=CC=CC=C19"
+},
+{
+  "smiles": "CC1(C2=CC=CC=C2[N+](=C1/C=C/C3=C(N(C4=CC=CC=C43)C)C5=CC=CC=C5)C)C.[Cl-]"
+},
+{
+  "smiles": "CC(C)(CN)C1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "CC(C)(C)C1=CC2=CC=CC=C2N1"
+},
+{
+  "smiles": "C1=CC2=C(C=C1C#N)C(=CN2)C=O"
+},
+{
+  "smiles": "C1=CC=C(C=C1)N=CC2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "COC1=CC2=C(C=C1)C=CN2"
+},
+{
+  "smiles": "CC(N1C=CC2=CC=CC=C21)OC"
+},
+{
+  "smiles": "C[N+]1=C(C=CC(=C1)C(=O)N2CCCCC2)/C=C/C3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "CC1=CC(=CC2=C1C(=C(S2)C3=C(C4=C(N3)C(=CC(=C4)Cl)Cl)OS(=O)(=O)[O-])OS(=O)(=O)[O-])Cl.[Na+].[Na+]"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=C(N2)O)N=NC(=O)C3=CC=NC=C3"
+},
+{
+  "smiles": "COC(=O)CCCC1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "CC1(C2=C(C=CC(=C2)OC)N(C13C=CC4=C(O3)C=CC(=C4)[N+](=O)[O-])C)C"
+},
+{
+  "smiles": "CC1=CC(=C2C(=C1)C(=O)C(=O)N2)C"
+},
+{
+  "smiles": "CN1C=CC2=C1C=CC3=C2C4=C(C=C3)C=CC(=C4)O"
+},
+{
+  "smiles": "C1C2=CC=CC=C2CN1CCC3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "CCC(CC1=C(NC2=CC=CC=C21)C3=CC=C(C=C3)Cl)N"
+},
+{
+  "smiles": "C1CCNC(C1)C2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)OC3C(C(C(C(O3)CO)O)O)O"
+},
+{
+  "smiles": "C1=CC2=C(C=C1F)C(=CN2)CCN.Cl"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CC3C(=O)NC(=S)N3"
+},
+{
+  "smiles": "CCC(CC1=C(NC2=CC=CC=C21)C3=CC=C(C=C3)Br)N"
+},
+{
+  "smiles": "COC1=CC2=C(C=C1)C=C(N2)C(=O)O"
+},
+{
+  "smiles": "COC1=CC2=C(C=C1)NC=C2CC#N"
+},
+{
+  "smiles": "COC1=CC=C(C=C1)N2C(=O)C3C(NC4(C3C2=O)C5=CC=CC=C5NC4=O)CC6=CNC7=CC=CC=C76"
+},
+{
+  "smiles": "COC1=C(C=C2C(=C1)C=C(N2)C(=O)O)OCC3=CC=CC=C3"
+},
+{
+  "smiles": "CCOC(=O)C1=C(N=C2N(C1C3=CC=CS3)C(=O)/C(=C/C4=CNC5=CC=CC=C54)/S2)C6=CC=CC=C6"
+},
+{
+  "smiles": "C1=CC2=C(C(=C1)C=O)NC=C2"
+},
+{
+  "smiles": "CC(C)NCCC1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "C1=CC(=CC=C1C2=CC3=C(N2)C=C(C=C3)C(=N)N)OC4=CC=C(C=C4)C(=N)N"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)C(C3=CC(=C(C(=C3)OC)OC)OC)C4=C(NC5=CC=CC=C54)C"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CN.C(=O)(C(=O)O)O"
+},
+{
+  "smiles": "B1(OC(C(O1)(C)C)(C)C)C2=CC3=C(C=C2)NC=C3"
+},
+{
+  "smiles": "CC1CC2=C(C3=CC=CC=C3N2CN1C)C"
+},
+{
+  "smiles": "CCN1C(=O)/C(=C/C2=CN(C3=CC=CC=C32)CC(=O)O)/C(=O)NC1=O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C3(C(=O)C4=C(N3)C=CC(=C4)[N+](=O)[O-])C5=CNC6=C5C=C(C=C6)Br"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)C(C3=C(C(=CC=C3)OC)OC)C4=C(NC5=CC=CC=C54)C"
+},
+{
+  "smiles": "CCOC(=O)C(=O)C1=CNC2=C1C=C(C=C2)Br"
+},
+{
+  "smiles": "CCOC(=O)N1CCC2=C(C1)C3=C(N2)C=CC(=C3)F"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)CC(C3=CC=NC=C3)C4=C(NC5=CC=CC=C54)C"
+},
+{
+  "smiles": "CCOC(=O)C1=C(N=C2N(C1C3=CC=C(C=C3)C)C(=O)/C(=C\\\\4/C5=CC=CC=C5NC4=O)/S2)C"
+},
+{
+  "smiles": "C1CN(C2=CC=CC=C21)C(=O)C(=O)C3=CN(C4=CC=CC=C43)CC5=CC=CC=C5Cl"
+},
+{
+  "smiles": "C1CN(CCN1)C(=O)C2=CC3=C(C=C2)C=CN3"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2CC3=CC(=CC=C3)Cl)CC(=O)O"
+},
+{
+  "smiles": "CCOC(=O)CCCCC(=O)C1=C(NC(=O)N1)CSC2=NC3=C(C4=CC=CC=C4N3C(C)C)N=N2"
+},
+{
+  "smiles": "C/C(=C\\\\C1=CNC2=CC=CC=C21)/[N+](=O)[O-]"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C=NC3=CN=CC=C3"
+},
+{
+  "smiles": "C1CN(CCC1N)CCC2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "C1CN=C(N1)C2=CC=C(C=C2)OC3=CC=C(C=C3)C4=CC5=C(N4)C=C(C=C5)C6=NCCN6"
+},
+{
+  "smiles": "CC1=C[C@@H]2[C@@H]([C@H](C3=C2C4=CC=CC=C4N3)C5=CNC6=CC=CC=C65)C(C1)(C)C"
+},
+{
+  "smiles": "C1CN(C2=CC=CC=C21)C(=O)C(=O)C3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C(=O)C(F)(F)F"
+},
+{
+  "smiles": "C1=CC2=C(C=CN2)C=C1C=O"
+},
+{
+  "smiles": "CC1=CC(=NN1C2=NN=C(C3=C2NC4=CC=CC=C43)NN)C.Cl"
+},
+{
+  "smiles": "COCC(=O)OC1=CC2=C(C=C1)NC(=C2)C(=O)C3=CC4=CC=CC=C4N3"
+},
+{
+  "smiles": "C1=CC2=C(C=C1Br)NC=C2C(=O)O"
+},
+{
+  "smiles": "C1C(C2=C(N1C(=O)C3=CC4=C(N3)C=CC(=C4)N)C=C(C5=CC=CC=C52)N)CCl"
+},
+{
+  "smiles": "C1CCN(CC1)CC(CN2C=C(C3=CC=CC=C32)/C=C/C(=O)C4=CC=CC=C4)O"
+},
+{
+  "smiles": "CC(=O)NC1=CC2=C(C=C1)NC(=C2)C(=O)N3CC(C4=C3C=C(C5=CC=CC=C54)[N+](=O)[O-])CCl"
+},
+{
+  "smiles": "COC1=CC2=C(C=C1)NC(=C2)C(=O)N3CC(C4=C3C=C(C5=CC=CC=C54)N)CCl"
+},
+{
+  "smiles": "C1=CC=C(C=C1)S(=O)(=O)N2C=CC3=CC=CC=C32"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)/C=C/3\\\\C=NC4=CC=CC=C43"
+},
+{
+  "smiles": "CN1CCN(CC1)CN2C=C(C3=CC=CC=C32)/C=C/C(=O)C4=CC=C(C=C4)OC"
+},
+{
+  "smiles": "CC1=C(NC(=C1C(=O)N2CCC[C@@H]2CN3CCCC3)C)/C=C\\\\4/C5=C(C=CC(=C5)S(=O)(=O)CC6=C(C=CC=C6Cl)Cl)NC4=O"
+},
+{
+  "smiles": "CC(C(=O)O)OC1=C(C=C(C=C1)/C=C\\\\2/C(=O)N(C(=NC3=CC=CC=C3)S2)CCC4=CNC5=CC=CC=C54)OC"
+},
+{
+  "smiles": "CC1(C(C1(C)C)C(=O)C2=CN(C3=CC=CC=C32)CC4CCOCC4)C"
+},
+{
+  "smiles": "C1COCCN1CC(CN2C=C(C3=CC=CC=C32)/C=C/C(=O)C4=CC=CS4)O"
+},
+{
+  "smiles": "COC(=O)CCC1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "CCOC(=O)C1=C(SC2=C1CCC(C2)C)NC(=O)/C(=C/C3=CNC4=CC=CC=C43)/C#N"
+},
+{
+  "smiles": "CC(C)C1=CC=C(C=C1)/C=C/C(=O)NC(CC2=CNC3=CC=CC=C32)C(=O)OC"
+},
+{
+  "smiles": "B(C1=CC2=C(N1C(=O)OC(C)(C)C)C=C(C=C2)C)(O)O"
+},
+{
+  "smiles": "CN(C)CC1=CNC2=C1C=C(C=C2)OC"
+},
+{
+  "smiles": "CC1=CC(=C(C=C1)C(C)C)OCCN2C=C(C3=CC=CC=C32)/C=C/4\\\\C5=CC=CC=C5N(C4=O)C6=CC=CC=C6"
+},
+{
+  "smiles": "CCC1=C2C(=CC=C1)C(=CN2CC(=O)N3CCCC3)/C=C/4\\\\C5=CC=CC=C5N(C4=O)C6=CC=CC=C6"
+},
+{
+  "smiles": "CC1=C(NC(=C1C(=O)N2CCN(CC2)C)C)/C=C\\\\3/C4=C(C=CC(=C4)S(=O)(=O)N(C)C5=CC(=CC=C5)Cl)NC3=O"
+},
+{
+  "smiles": "C1=CC(=C2C=CNC2=C1)C(F)(F)F"
+},
+{
+  "smiles": "CC(C)(C)SC1=C(N(C2=C1C=C(C=C2)OCC3=NC4=CC=CC=C4C=C3)CC5=CC=C(C=C5)Cl)CC(C)(C)C(=O)OC"
+},
+{
+  "smiles": "[B-](F)(F)(F)F.CCN\\\\1C2=C3C(=C(C=C2)Cl)C=CC=C3/C1=C\\\\C=C\\\\4/CCC(=C4C5=CC=CC=C5)/C=C/C6=[N+](C7=C8C6=CC=CC8=C(C=C7)Cl)CC"
+},
+{
+  "smiles": "[2H]C([2H])(C1=CNC2=CC=CC=C21)C(=O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C(=O)C(=O)NCCS(=O)C3=C(NC4=CC=CC=C43)C5=CC=C(C=C5)F"
+},
+{
+  "smiles": "C1=CC=C(C=C1)COC2=CC3=C(C=C2)C(=CN3)CC(=O)O"
+},
+{
+  "smiles": "CN1C2=C(C3=CC=CC=C31)C(=O)NCC2"
+},
+{
+  "smiles": "B1(OC(C(O1)(C)C)(C)C)C2=CC3=CC=CC=C3N2"
+},
+{
+  "smiles": "C1=CC=C(C=C1)S(=O)(=O)N2C=CC3=C2C=CC(=C3)N"
+},
+{
+  "smiles": "CNS(=O)(=O)CCC1=CC2=C(C=C1)NC=C2"
+},
+{
+  "smiles": "CCN1C2=CC=CC=C2C3=C1SCCC3CNC"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)N1CCN(CC1)C2=CC=CC3=C2C=CN3"
+},
+{
+  "smiles": "CN1CCCC[C@H]1CN2C=C(C3=CC=CC=C32)C(=O)C4=C(C=CC(=C4)[N+](=O)[O-])I"
+},
+{
+  "smiles": "CN([C@@H]1CCC2=C(C3=CC=CC=C3N2C1)CC(=O)O)S(=O)(=O)C4=CC=C(C=C4)F"
+},
+{
+  "smiles": "CC(C)(CO)C1=CC2=CC(=C(C=C2N1C[C@H](CO)O)F)NC(=O)C3(CC3)C4=CC5=C(C=C4)OC(O5)(F)F"
+},
+{
+  "smiles": "CC(C)(COCC1=CC=CC=C1)C2=CC3=CC(=C(C=C3N2C[C@H](COCC4=CC=CC=C4)O)F)N"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)N[C@@H](CC1=CNC2=C1C=C(C=C2)Cl)C(=O)O"
+},
+{
+  "smiles": "CN1C(=O)C2=C(C=N1)C3=CC=CC=C3N2CCCC(=O)NCCSCC4=CC=CO4"
+},
+{
+  "smiles": "CC(C)N(CC(COC1=CC=CC2=C1C=CN2)O)CC(COC3=CC=CC4=C3C=CN4)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)N3C=C(C4=CC=CC=C43)CCNC(=O)CC5=CN(C6=CC=CC=C65)C7=CNC8=CC=CC=C87"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)N[C@@H](CC1(C2=CC=CC=C2NC1=O)C3=CN(C4=CC=CC=C43)S(=O)(=O)CC[Si](C)(C)C)C(=O)OC"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C[C@@H](C(=O)N[C@@H](CC3=CNC4=CC=CC=C43)C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@@H](CC5=CNC6=CC=CC=C65)C(=O)N[C@@H](CC7=CNC8=CC=CC=C87)C(=O)N[C@@H](CCCN=C(N)N)C(=O)O)NC(=O)[C@H](CCCN=C(N)N)N"
+},
+{
+  "smiles": "CC(=O)O.C1=CC=C2C(=C1)C(=CN2)C[C@@H](C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@@H](CC3=CNC4=CC=CC=C43)C(=O)N[C@@H](CC5=CNC6=CC=CC=C65)C(=O)N[C@@H](CC7=CNC8=CC=CC=C87)C(=O)N[C@@H](CC9=CNC1=CC=CC=C19)C(=O)N)N"
+},
+{
+  "smiles": "COCCN1C=CC2=C1C=CC=C2OCC(=O)N3CCC4=C(C3)C5=C(N4)C(=CC=C5)Br"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CCCOP(=O)(O)O"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1CC3=CC=CC4=CC=CC=C43)C=O"
+},
+{
+  "smiles": "CN1CCC(CC1)C2=CNC3=C2C=C(C=C3)O"
+},
+{
+  "smiles": "CCOC(=O)C1=CC2=C3CCN(C3=C(C(=C2S1)OC)O)C(=O)C4=CC5=C6CCN(C6=C(C(=C5S4)OC)OC)C(=O)OC(C)(C)C(Cl)(Cl)Cl"
+},
+{
+  "smiles": "CCOC(=O)C1=CC2=C3CCN(C3=C(C(=C2S1)OC)O)C(=O)C4=CC5=C6CCN(C6=C(C(=C5S4)OC)O)C(=O)C"
+},
+{
+  "smiles": "C1CN(CC2=C1C3=CC=CC=C3N2)C(=O)C4=CC=CC=C4"
+},
+{
+  "smiles": "COC(=O)C(CC1=CNC2=CC=CC=C21)NC(=O)C(CC3=CNC4=CC=CC=C43)NC(=O)OCC5=CC=CC=C5"
+},
+{
+  "smiles": "CC1=CC(CC(C2=C1NC3=CC=CC=C32)(C)C)(C)C4=CNC5=CC=CC=C54"
+},
+{
+  "smiles": "C1=CC(=CC(=C1)[N+](=O)[O-])C(=O)CC2(C3=C(C=CC(=C3)Br)NC2=O)O"
+},
+{
+  "smiles": "CC1C2=C(CCN1)C3=C(N2)C=C(C=C3)O"
+},
+{
+  "smiles": "C1=CC2=C3C(=C1)C(=O)N(C3=CC=C2)CC(=O)O"
+},
+{
+  "smiles": "CC1=C2C(=CC=C1)C(=C(N2)O)N=O"
+},
+{
+  "smiles": "C1CNC(=O)C2=C1C3=C(N2)C=CC(=C3)Cl"
+},
+{
+  "smiles": "C1=CC2=C(C(=O)N=C2C=C1)C3=C(N=C(S3)NC4=CC=C(C=C4)O)O"
+},
+{
+  "smiles": "CCOC(=O)CC(=O)C1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=C(N2)C3=CN=CC=C3"
+},
+{
+  "smiles": "CC1=C(C=C(C=C1)C(C)C)CN2C3=CC=CC=C3C(=O)C2=O"
+},
+{
+  "smiles": "C1=CC=C(C=C1)C(CN)C2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=C(N2)O)N=NC3=C4C=CC=CC4=NC3=O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CCC(=O)N=NC3=C(NC4=CC=CC=C43)O"
+},
+{
+  "smiles": "CC1=CC2=C(C=C1)NC(=C2CN3CCOCC3)CCN(C)C"
+},
+{
+  "smiles": "C1=CC=C(C=C1)NC(=O)NCCC2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "C1CC2=CC=CC=C2N(C1)C(=O)CN3C=C(C4=CC=CC=C43)C=O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)/C=C/3\\\\C4=CC=CC=C4NC3=O"
+},
+{
+  "smiles": "C1=CC=C(C=C1)CN2C3=CC=CC=C3C4=NNC(=S)N=C42"
+},
+{
+  "smiles": "C1COCCN1C2=NC=NC3=C2NC4=CC=CC=C43"
+},
+{
+  "smiles": "C1CC2=C3C(=CC=C2)C(=CN3C1)C4=C(C(=O)NC4=O)C5=CNC6=CC=CC=C65"
+},
+{
+  "smiles": "CN1C2=CC=CC=C2C3=C1N=C(N=N3)SCCN4CCOCC4"
+},
+{
+  "smiles": "CC(=O)C1=CN(C2=CC=CC=C21)CC3=CN=C(C=C3)Cl"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)SC(=N)N.I"
+},
+{
+  "smiles": "C1=CC=NC(=C1)C2=C(C3=C(N2)C=CC(=C3)F)CCN.Cl"
+},
+{
+  "smiles": "C1=CC2=C(C=C1Cl)C(=C(N2)C3=CC=NC=C3)CCN.Cl"
+},
+{
+  "smiles": "C1=CC=NC(=C1)C2=C(C3=C(N2)C(=CC=C3)Br)CCN.Cl"
+},
+{
+  "smiles": "C1=CC2=C(C=C1Br)C(=C(N2)O)N=NC(=S)N"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2CC3=CC=C(C=C3)F)CC(=O)O"
+},
+{
+  "smiles": "C1=CC2=C(C=C1Br)NC(=C2C3=NC4=C(C3=O)C=CC(=C4)Br)O"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)[Se][Se]C3=C(NC4=CC=CC=C43)C"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CCNC(=O)CCl"
+},
+{
+  "smiles": "CC1=CC2=C(C=C1)NC3=C2CN(CC3)C(=O)C"
+},
+{
+  "smiles": "C1=CC2=C(C=CN2)C=C1CO"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2C3=NN=C(C=C3)Cl)CC(=O)O"
+},
+{
+  "smiles": "CC1=C(N(C2=C1C=C(C=C2)O)CC3=CC=C(C=C3)OCCN4CCCCC4)C5=CC=C(C=C5)O"
+},
+{
+  "smiles": "CC1=CC=CC=C1CNCCC2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "CCOC(=O)C1=CC2=CC(=CC(=C2N1)F)S(=O)(=O)C"
+},
+{
+  "smiles": "CCOC(=O)COC1=CC2=C(C=C1)C(=C3N2C=CC=C3)C#N"
+},
+{
+  "smiles": "CN(C)S(=O)(=O)C1=CC\\\\2=C(C=C1)NC(=O)/C2=C/C3=CC4=C(N3)CCCC4"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2CC3=CN=C(S3)Cl)C=C(C#N)C#N"
+},
+{
+  "smiles": "C1=CC2=C(C=C1Br)C(=C(N2)C3=CC=NC=C3)CCN.Cl"
+},
+{
+  "smiles": "C1=CC2=C(C=C1F)C(=C(N2)C3=CC=NC=C3)CCN.Cl"
+},
+{
+  "smiles": "COC(=O)CC1=CN(C2=CC=CC=C21)C3=C(C=C(C=N3)C(F)(F)F)Cl"
+},
+{
+  "smiles": "CN1C(=C(SC1=S)C2=C3C=CC=CC3=NC2=O)O"
+},
+{
+  "smiles": "CC1=CC(=CC=C1)CSC2=NC3=C(C4=CC=CC=C4N3)N=N2"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CC(C(=O)O)NC(=O)C3=CC=C(C=C3)Cl"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CCNC(=O)CCC(=O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=C(N2)/C=C/[N+](=O)[O-]"
+},
+{
+  "smiles": "C1=CC=C2NC(=O)/C(=C\\\\C(=O)/C=C/3\\\\C(=O)NC4=CC=CC=C34)/C2=C1"
+},
+{
+  "smiles": "COC1=CC2=C(C=C1)NC=C2/C=C\\\\3/C4=C(C=CC=C4Cl)NC3=O"
+},
+{
+  "smiles": "CC1=C(C2=C(N1C)C=CC(=C2)OC)C3=CSC(=N3)NC(=O)CCCC4=CNC5=CC=CC=C54"
+},
+{
+  "smiles": "C1=CC(=CN=C1)/C=C/C2=CNC3=C2C=CC(=C3)F"
+},
+{
+  "smiles": "B(C1=CC2=C(N1C(=O)OC(C)(C)C)C=C(C=C2)CO[Si](C)(C)C(C)(C)C)(O)O"
+},
+{
+  "smiles": "B1(OC(C(O1)(C)C)(C)C)C2=C3C(=CC=C2)C=CN3"
+},
+{
+  "smiles": "C1CNCC=C1C2=CNC3=C2C=C(C=C3)F"
+},
+{
+  "smiles": "C1CC(OC1)CNCC2=C3C=CNC3=CC=C2"
+},
+{
+  "smiles": "COC(=O)[C@@H]1CC2=C([C@@H](N1)C3=CC4=C(C=C3)OCO4)NC5=CC=CC=C25"
+},
+{
+  "smiles": "C1=CC(=C2C=CNC2=C1)CNCC3=CC=CO3"
+},
+{
+  "smiles": "C1[C@H](C2=C(N1C(=O)C3=CC4=C(N3)C=CC(=C4)NC(=O)C5=CC6=C(N5)C=CC(=C6)NC(=O)CCS)C=C(C7=CC=CC=C72)O)CCl"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)C(C3=CC=C(O3)C4=CC(=CC=C4)Br)C5=C(NC6=CC=CC=C65)C"
+},
+{
+  "smiles": "CC1=CC=C(C=C1)S(=O)(=O)N[C@@H](C)C(=O)OC2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "COC(=O)C1=CNC2=C1C=C(C=C2)OCC3=CC=CC=C3"
+},
+{
+  "smiles": "CC1=CC=C(C=C1)S(=O)(=O)[O-].CC1(C2=C(C3=CC=CC=C3C=C2)[N+](=C1/C=C/C4=C(/C(=C/C=C/5\\\\C(C6=C(N5C)C7=CC=CC=C7C=C6)(C)C)/CCC4)Cl)C)C"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C3=C(N2)N=C(N=N3)SCC(=O)NN"
+},
+{
+  "smiles": "CCCCOC1=C(C2=CC=CC=C2C=C1)C(C3=C(NC4=CC=CC=C43)C)C5=C(NC6=CC=CC=C65)C"
+},
+{
+  "smiles": "[B-](F)(F)(F)F.CCCCN\\\\1C2=CC=CC3=C2C(=CC=C3)/C1=C/C=C/C4=[N+](C5=CC=CC6=C5C4=CC=C6)CCCC"
+},
+{
+  "smiles": "C1=CC=C(C=C1)S(=O)(=O)N2C=CC3=C(C=CC=C32)C(=O)O"
+},
+{
+  "smiles": "CN1C2=CC=CC=C2/C(=C\\\\C3=CN(C4=CC=CC=C43)CCOC5=CC=CC=C5)/C1=O"
+},
+{
+  "smiles": "B(C1=CC2=C(C=CC=C2N1C(=O)OC(C)(C)C)C)(O)O"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)N1C=C(C2=CC=CC=C21)C(=O)OC"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C(=O)CN.Cl"
+},
+{
+  "smiles": "B(C1=CC2=C(N1C(=O)OC(C)(C)C)C=CC(=C2)C(=O)OC)(O)O"
+},
+{
+  "smiles": "B(C1=CC2=C(N1C(=O)OC(C)(C)C)C=C(C=C2)C(=O)OC)(O)O"
+},
+{
+  "smiles": "C1CN(CCC1N)CC2=CNC3=CC=CC=C32.Cl.Cl"
+},
+{
+  "smiles": "CC(C)OC(=O)N[C@H]1CC2=C(C1)NC3=C2C=C(C=C3)Br"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)CC(=O)N3CCC4=C(C3)C5=C(N4)C(=CC=C5)Br"
+},
+{
+  "smiles": "C1=CC2=C(C=CN2)C(=C1)NC(=O)C(=O)NCCC3=CNC4=C3C=C(C=C4)F"
+},
+{
+  "smiles": "CCN(CC)CCNC(=O)C1=C(NC\\\\2=C1CCC/C2=C/3\\\\C4=C(C=CC(=C4)F)NC3=O)C"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CC(C(=O)NC(CCCN=C(N)N)C(=O)NC(CC3=CNC4=CC=CC=C43)C(=O)NC(CC5=CNC6=CC=CC=C65)C(=O)NC(CC7=CNC8=CC=CC=C87)C(=O)NC(CC9=CNC1=CC=CC=C19)C(=O)N)N"
+},
+{
+  "smiles": "CNS(=O)(=O)CC(C1=CC2=C(C=C1)NC=C2C3CCN(CC3)C)C4=CC5=C(C=C4)NC=C5C6CCN(CC6)C"
+},
+{
+  "smiles": "CC(=O)C1=CN(C2=CC=CC=C21)CCC(=O)N3CCC4=C(C3)C5=C(N4)C=CC(=C5)OC"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C3=C(N2C4=CC=CC(=C4)C5=CC(=CC=C5)N6C7=CC=CC=C7C8=C6N=CC=C8)N=CC=C3"
+},
+{
+  "smiles": "CC(CCCC(C)(C)O)CC(C1=CNC2=CC=CC=C21)C3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=C(N2)C3=C(C4=CC=CC=C4N3)OS(=O)(=O)[O-])OS(=O)(=O)[O-].[Na+].[Na+]"
+},
+{
+  "smiles": "C=CCN1C(=NNC1=S)C2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "C1=CC2=C(C=C1O)C(=CN2)CC=O"
+},
+{
+  "smiles": "COC1=CC=CC2=C1NC=C2"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CCC#N"
+},
+{
+  "smiles": "C1=CC=C(C=C1)COC2=CC3=C(C=C2)NC(=C3)C(=O)O"
+},
+{
+  "smiles": "CCOC(=O)C1=C(NC2=C1C=C(C=C2)O)C"
+},
+{
+  "smiles": "C1=C(C=C(C2=C1C(=C(N2)C3=NC4=C(C3=O)C=C(C=C4Cl)Cl)O)Cl)Cl"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=CN2CCC(=O)O"
+},
+{
+  "smiles": "CC(C)OC(=O)C1=CC2=C(N1)C=CC=C2OCC(CNC(C)(C)C)O"
+},
+{
+  "smiles": "C1=CC2=C(C(=C1)Cl)C3=C(C=C2)C(=C(S3)C4=C(C5=C(N4)C=CC(=C5)Br)OS(=O)(=O)[O-])OS(=O)(=O)[O-].[Na+].[Na+]"
+},
+{
+  "smiles": "CC(C1=CN=CC=C1)(C2=CNC3=CC=CC=C32)C4=CNC5=CC=CC=C54"
+},
+{
+  "smiles": "COC1=CC2=C(C=C1)NC3=C2CCNC3=O"
+},
+{
+  "smiles": "CC(=O)OC1=CNC2=C1C=C(C=C2)Br"
+},
+{
+  "smiles": "C1CNC(=O)C2=C1C3=CC=CC=C3N2"
+},
+{
+  "smiles": "C1=CC2=C(C=C1Cl)C(=C(N2)O)N=O"
+},
+{
+  "smiles": "C1=CC=C(C=C1)C(=O)N2C=CC3=CC=CC=C32"
+},
+{
+  "smiles": "CC1(C2=CC=CC=C2N(C13C=CC4=C(O3)C(=CC(=C4)[N+](=O)[O-])OC)C)C"
+},
+{
+  "smiles": "C1=CC=C(C=C1)COC2=CC3=C(C=C2)C=CN3"
+},
+{
+  "smiles": "C1=CC=C(C=C1)S(=O)(=O)CC2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "CN([C@@H](CC1=CNC2=CC=CC=C21)CN3CCCC3)C(=O)OCC4=CC=CC=C4"
+},
+{
+  "smiles": "CN1C2=CC=CC=C2C3=C1N=C(N=N3)SCCN4CCCCC4"
+},
+{
+  "smiles": "C1COC2(O1)C3=C(C=CC(=C3)Br)NC2=O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CCNS(=O)(=O)C3=CC=C(C=C3)CBr"
+},
+{
+  "smiles": "CC(C)N(C)CCC1=CNC2=C1C=C(C=C2)OC"
+},
+{
+  "smiles": "C1=CC=C(C=C1)CCN=CC2=C(NC3=CC=CC=C32)O"
+},
+{
+  "smiles": "CCN(CC)CN1C2=CC=CC=C2C(=O)C1=O"
+},
+{
+  "smiles": "CN1C2=CC=CC3=C2C(=CC=C3)C1=O"
+},
+{
+  "smiles": "COC1=CC2=C(C=C1)NC3=C2CNCC3"
+},
+{
+  "smiles": "CC1=C(C(=O)N(N1C)C2=CC=CC=C2)NC(=O)CSC3=NC4=C(C5=CC=CC=C5N4CCC6=CC=CC=C6)N=N3"
+},
+{
+  "smiles": "CC(CC(=O)O)C1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=CN2CCC3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "CN1CC2(C3CC4C5(C2C1C3CO4)C6=CC=CC=C6NC5=O)C=C"
+},
+{
+  "smiles": "C1=CC=C(C=C1)C(=O)CSC2=NC3=C(C4=CC=CC=C4N3)N=N2"
+},
+{
+  "smiles": "CC(=O)C1=CN(C2=CC=CC=C21)S(=O)(=O)C3=CC=CC=C3"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=O)C(=CC3=CNC4=CC=CC=C43)C2=O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=C(N2)C(=O)N3C4=CC=CC=C4N=N3"
+},
+{
+  "smiles": "CC1(C2=CC=CC=C2NC1=O)C"
+},
+{
+  "smiles": "CN(C)C1=CC2=C(C(CN2C(=O)C3=CC4=CC(=C(C(=C4N3)OC)OC)OC)CCl)C5=CC=CC=C51"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=C(N2)C(=O)NNC(=O)C3=CC4=CC=CC=C4N3"
+},
+{
+  "smiles": "C1=CC=C(C=C1)COC2=CC3=C(C=C2)NC=C3/C=C/[N+](=O)[O-]"
+},
+{
+  "smiles": "CN1CCC[C@@H]1CC2=CNC3=C2C=C(C=C3)C(CS(=O)(=O)C4=CC=CC=C4)N5C=C(C6=C5C=CC(=C6)/C=C/S(=O)(=O)C7=CC=CC=C7)C[C@H]8CCCN8C"
+},
+{
+  "smiles": "CC(=O)NC(CCC1=CNC2=CC=CC=C21)(C(=O)O)C(=O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=CN2CC(=O)N"
+},
+{
+  "smiles": "CC1=C(N(C2=C1C=C(C=C2)OCC3=CC=CC=C3)CC4=CC=C(C=C4)OCCN5CCCCCC5)C6=CC=C(C=C6)OCC7=CC=CC=C7"
+},
+{
+  "smiles": "C1COCCN1CC2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "CCCOC1=CC=CC=C1C(C2=C(NC3=CC=CC=C32)C)C4=C(NC5=CC=CC=C54)C"
+},
+{
+  "smiles": "CN(C)C=NC1=C(NC2=C1C=CC(=C2)OC)C(=O)OC"
+},
+{
+  "smiles": "B1(OC(C(O1)(C)C)(C)C)C2=CC3=C(C=C2)C=CN3C(=O)OC(C)(C)C"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)C(C3=CC=CC=C3F)C4=C(NC5=CC=CC=C54)C"
+},
+{
+  "smiles": "CN1CC[C@]2([C@@H]1NC3=CC=CC=C32)C4=C5C(=CC=C4)[C@]6(CCN([C@H]6N5)C)[C@@]78CCN(C7NC9=CC=CC=C89)C"
+},
+{
+  "smiles": "CC(C)(C)C(=O)NC(CC1=CNC2=CC=CC=C21)C(=O)O"
+},
+{
+  "smiles": "COC(=O)CN1C=C(C2=CC=CC=C21)C=C3C(=O)NC(=O)NC3=O"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)NC1=CC2=C(C=C1)NC(=C2)C(=O)O"
+},
+{
+  "smiles": "CC1=C(C2=C(C=C1)C3([C@H]4[C@@H](C(N3)CC5=CNC6=CC=CC=C65)C(=O)N(C4=O)C7=CC=C(C=C7)NC(=O)C)C(=O)N2)C"
+},
+{
+  "smiles": "CC1=CC2=C(C(=C1)Cl)NC(=O)C23[C@H]4[C@@H](C(N3)CC5=CNC6=CC=CC=C65)C(=O)N(C4=O)C7=CC=C(C=C7)NC(=O)C"
+},
+{
+  "smiles": "C1CC2=C3C(=CC=C2)C(=CN3C1)[C@H]4[C@H](C(=O)NC4=O)C5=CNC6=CC=CC=C65"
+},
+{
+  "smiles": "CC(C)(C)[Si](C)(C)OC1=CC2=C(C=C1)C=CN2"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)N1C=CC2=C1C=C(C=C2)CO"
+},
+{
+  "smiles": "COC(=O)[C@@H](CC1=CNC2=CC=CC=C21)N.Cl"
+},
+{
+  "smiles": "CN1CCC(=CC1)C2=CNC3=C2C=C(C=C3)[N+](=O)[O-]"
+},
+{
+  "smiles": "CC1=C2C(=CC=C1)C3([C@H]4[C@@H](C(N3)CC5=CNC6=CC=CC=C65)C(=O)N(C4=O)C7=CC=C(C=C7)NC(=O)C)C(=O)N2"
+},
+{
+  "smiles": "CC(=O)NC1=CC=C(C=C1)N2C(=O)[C@H]3[C@@H](C2=O)C4(C5=CC=CC=C5NC4=O)NC3CC6=CNC7=CC=CC=C76"
+},
+{
+  "smiles": "C1=CC(=CC2=C1C=CN2)CN"
+},
+{
+  "smiles": "C[C@@H](C(=O)NCCC1=CNC2=CC=CC=C21)NC(=O)C3=CC4=C(N3C)C=CC(=C4)OC"
+},
+{
+  "smiles": "CC(C)(C#N)C1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "CN1C2=C(C=C(C=C2)OC)C=C1C(=O)NCC(=O)NCCC3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "CC(=O)NC1=CC=C(C=C1)N2C(=O)[C@H]3[C@@H](C2=O)C4(C5=C(C=CC(=C5)[N+](=O)[O-])NC4=O)NC3CC6=CNC7=CC=CC=C76"
+},
+{
+  "smiles": "COC1=C2C=C(NC2=C(C=C1)OC)C(=O)NCCC(=O)NCCC3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "[B-](F)(F)(F)F.CC1(C2=CC=CC=C2[N+](=C1/C=C/C=C/C=C\\\\3/C(C4=CC=CC=C4N3C)(C)C)C)C"
+},
+{
+  "smiles": "CC(C(=O)O)N1C=CC2=CC=CC=C21"
+},
+{
+  "smiles": "C1CNCCC12C3=CC=CC=C3NC2=O"
+},
+{
+  "smiles": "COC(=O)/C=C/C1=CC=CC2=C1NC=C2"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=CC=C2CN3C4=C(C=C(C=C4)F)C(=C3C(=O)O)CC(=O)O"
+},
+{
+  "smiles": "C1CN(CCN1)C2=CC=CC3=C2C=CN3.Cl.Cl"
+},
+{
+  "smiles": "[B-](F)(F)(F)F.CCCCN\\\\1C2=C3C(=C(C=C2)OCCCC)C=CC=C3/C1=C/C=C/C=C/C4=[N+](C5=C6C4=CC=CC6=C(C=C5)OCCCC)CCCC"
+},
+{
+  "smiles": "C1=CC(=CN=C1)CNCC2=CC3=C(C=C2)NC=C3.Cl.Cl"
+},
+{
+  "smiles": "B(C1=CC2=C(N1)C=C(C=C2)C(=O)OC)(O)O"
+},
+{
+  "smiles": "CC1=CC2=C(C=C1)NC(=C2N=CN(C)C)C(=O)OC"
+},
+{
+  "smiles": "CC(C)C[C@@H](C(=O)O)NC(=O)[C@H](CC1=CNC2=CC=CC=C21)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](C(C)C)NC(=O)[C@H](CC3=CNC4=CC=CC=C43)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](CC5=CNC6=CC=CC=C65)NC(=O)[C@H](CCCCN)N"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)NC1=CC(=C2C(=C1)NC=C2C=O)C(=O)OC"
+},
+{
+  "smiles": "CC(C)(C)[Si](C)(C)OC1=CC2=C(C=C1)NC=C2"
+},
+{
+  "smiles": "B1(OC(C(O1)(C)C)(C)C)C2=CC3=C(C=C2)C=CN3S(=O)(=O)C4=CC=CC=C4"
+},
+{
+  "smiles": "COC1=CC=C(C=C1)CCNCC2=C3C=CNC3=CC=C2.Cl"
+},
+{
+  "smiles": "B1(OC(C(O1)(C)C)(C)C)C2=CC3=C(C=C2)N(C=C3)S(=O)(=O)C4=CC=CC=C4"
+},
+{
+  "smiles": "B(C1=CC2=C(C=CC=C2N1C(=O)OC(C)(C)C)C(=O)OCC)(O)O"
+},
+{
+  "smiles": "CC1=CC=C(C=C1)S(=O)(=O)[O-].CC1(C(=[N+](C2=C1C3=CC=CC=C3C=C2)C)/C=C/C4=C(/C(=C/C=C/5\\\\C(C6=C(N5C)C=CC7=CC=CC=C76)(C)C)/CCC4)Cl)C"
+},
+{
+  "smiles": "CC(C)(C)[Si](C)(C)OCC1=CC2=CC=CC=C2N1"
+},
+{
+  "smiles": "[B-](F)(F)(F)F.CCCCN\\\\1C2=C(C3=CC=CC=C3C=C2)C(/C1=C/C=C/4\\\\CCCC(=C4Cl)/C=C/C5=[N+](C6=C(C5(C)C)C7=CC=CC=C7C=C6)CCCC)(C)C"
+},
+{
+  "smiles": "CC[C@H](C)[C@@H](C(=O)N[C@@H](CCCN=C(N)N)C(=O)N[C@@H](CC1=CNC2=CC=CC=C21)C(=O)N[C@@H](CC(C)C)C(=O)O)NC(=O)[C@H](CC3=CNC4=CC=CC=C43)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](CCCN=C(N)N)NC(=O)[C@H](CC5=CNC6=CC=CC=C65)NC(=O)[C@H](CCCCN)N"
+},
+{
+  "smiles": "C1CN(CC2=C1NC3=C2C=CC=C3Br)C(=O)CN4C=CC5=CC=CC=C54"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)N/N=C/C1=CC2=C(C=C1)C=CN2"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=CN2CCC(=O)NCCC3=CNC4=C3C=C(C=C4)Cl"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)NC[C@@H](CC1=CNC2=CC=CC=C21)C(=O)O"
+},
+{
+  "smiles": "B1(OC(C(O1)(C)C)(C)C)C2=C3C(=CC=C2)C=CN3C"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CC(C(=O)O)NC(=O)C(=O)C3=CN(C4=CC=CC=C43)CC5=CC=C(C=C5)CN6C=C(C7=CC=CC=C76)C(=O)C(=O)NC(CC8=CNC9=CC=CC=C98)C(=O)O"
+},
+{
+  "smiles": "CCCN1CCC(CC1)C2=CC3=C(C=CC=C3N2)C(=O)N.CN1CCC(CC1)C2=CC3=C(C=CC=C3N2)C(=O)N.C1CNCCC1C2=CC3=C(C=CC=C3N2)C(=O)N.C1=CC(=CC(=C1)C(F)(F)F)C2=CC3=C(C=CC=C3N2)C(=O)N"
+},
+{
+  "smiles": "COC(=O)/C(=N/O)/C1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "COCCN1C=CC2=C1C=CC=C2OCC(=O)NC3=NC(=CS3)C4=CNC5=CC=CC=C54"
+},
+{
+  "smiles": "CC1=CC2=C(C=C1C)NN=C2C3=CC4=CC=CC=C4N3.C1=CC=C2C(=C1)C=C(N2)C3=NNC4=C3C=CC(=C4)C(F)(F)F.C1=CC=C2C(=C1)C=C(N2)C3=NNC4=C3C=CC(=C4)S(=O)(=O)N.C1=CC=C2C(=C1)C=C(N2)C3=NNC4=C3C=C(C=C4)S(=O)(=O)N"
+},
+{
+  "smiles": "CC(C)C1=CC=C(C=C1)C2=CC3=C(C=CC=C3N2)C(=O)N.COC1=CC=CC(=C1)C2=CC3=C(C=CC=C3N2)C(=O)N.C1=CC(=C2C=C(NC2=C1)C3=CC=C(C=C3)C(F)(F)F)C(=O)N.C1=CC(=C2C=C(NC2=C1)C3=CC=C(C=C3)F)C(=O)N"
+},
+{
+  "smiles": "C1=CC(=C2C=CNC2=C1)/C=C\\\\3/C(=O)C4=C(O3)C=C(C=C4)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C(C(C3=CNC4=CC=CC=C43)C(=N)C(=O)O)C(=N)C(=O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CCC(=O)NCCCCCC(=O)NC3=C(C=C(C=C3)C(=O)N[C@@H](CC4=CNC5=CC=CC=C54)C(=O)O)OCCC6=CNC7=CC=CC=C76"
+},
+{
+  "smiles": "C1=CC=C(C=C1)COC2=CC3=C(C=C2)C(=CN3)CC4=CNC5=C4C=CC(=C5)OCC6=CC=CC=C6"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CC(=O)[O-]"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C(=O)NN"
+},
+{
+  "smiles": "CC(=O)N/C(=C\\\\C1=CNC2=CC=CC=C21)/C(=O)NC(CC3=CNC4=CC=CC=C43)C(=O)O"
+},
+{
+  "smiles": "CC1CCCCN1CC2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "CN1C(=S)CC2=CC=CC=C21"
+},
+{
+  "smiles": "C1CNCCC2=C1C3=C(N2)C=CC(=C3)F"
+},
+{
+  "smiles": "C1CN(C2C1(C3=CC=CC=C3N2)C4=CC5=CC=CC=C5N4)C(=O)C(F)(F)F"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=C(N2)C(=O)N"
+},
+{
+  "smiles": "C1COCCN1C(=O)CSC2=NC3=C(C4=CC=CC=C4N3)N=N2"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C=NC3=CC=CC(=C3)C(F)(F)F"
+},
+{
+  "smiles": "COC1=CC=CC=C1/C=C\\\\2/C3=CC=CC=C3NC2=O"
+},
+{
+  "smiles": "CC1(CN(C2=CC=CC=C21)C3=CC=CC=C3)CCCNC"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C=NC3=CC=C(C=C3)F"
+},
+{
+  "smiles": "CC1=C(NC2=C1C=C(C=C2)OCC3=CC=CC=C3)C(=O)N4CCOCC4"
+},
+{
+  "smiles": "C1=CC2=C(C=C1F)NC=C2CCN"
+},
+{
+  "smiles": "CN(C)CCC1=CNC2=C1C=C(C=C2)CC3COC(=O)N3"
+},
+{
+  "smiles": "CCOC(=O)CSC1=C(NC2=CC=CC=C21)C3=CC=CS3"
+},
+{
+  "smiles": "CN(C)CC(=O)C1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C(CN)C3=CC=CS3"
+},
+{
+  "smiles": "CC1=CC2=C(C=C1)N3CNCCC3=C2C"
+},
+{
+  "smiles": "C1C2=CC=CC=C2C(=O)N1C(CC3=CNC4=CC=CC=C43)C(=O)O"
+},
+{
+  "smiles": "CCN(CC)C(=O)CSC1=NC2=C(C3=CC=CC=C3N2)N=N1"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=CC=C2NC(=O)CSC3=NC4=C(C5=CC=CC=C5N4)N=N3"
+},
+{
+  "smiles": "CCOC(=O)CSC1=C(NC2=CC=CC=C21)C"
+},
+{
+  "smiles": "C1CN(CC2=C1NC3=C2C=C(C=C3)F)CCCC(=O)C4=CC=C(C=C4)F"
+},
+{
+  "smiles": "COC1=CC2=C(C=C1)NC3=C2NC=NC3=S"
+},
+{
+  "smiles": "C=C(C1=CN(C2=CC=CC=C21)C3=C(C=C(C=N3)C(F)(F)F)Cl)C4=CN(C5=CC=CC=C54)C6=C(C=C(C=N6)C(F)(F)F)Cl"
+},
+{
+  "smiles": "CC1=C2CCNCN2C3=C1C=C(C=C3)OC"
+},
+{
+  "smiles": "CC1=C(C2=C(N1)C(=CC=C2)C(=O)C3=CC=C(C=C3)OC)CC(=O)O"
+},
+{
+  "smiles": "CS(=O)(=O)NC1=CC2=C(C=C1)NC(=C2)C(=O)O"
+},
+{
+  "smiles": "CC1=CC=C(C=C1)S(=O)(=O)CC2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "CC1=C(C2=CC3=C(C=C2N1C(=O)C4=CC=CS4)OCO3)CC(=O)O"
+},
+{
+  "smiles": "CC(CC1=C(NC2=CC=CC=C21)C3=CC=C(C=C3)Br)N"
+},
+{
+  "smiles": "C[Si](C)(C)N1C=CC2=CC=CC=C21"
+},
+{
+  "smiles": "CCNC[C@H](CC1=CNC2=CC=CC=C21)N"
+},
+{
+  "smiles": "CN1C2=CC=CC=C2C3=C1N=C(N=N3)NN"
+},
+{
+  "smiles": "C1=CC=C(C=C1)C2=C(C(=O)N(N2)C3=NC(=CS3)C4=CC=C(C=C4)Br)/C=C/5\\\\C=NC6=CC=CC=C65"
+},
+{
+  "smiles": "C1=CC=NC(=C1)CC2(C3=C(C=CC(=C3)Br)NC2=O)O"
+},
+{
+  "smiles": "C1=CC=C(C(=C1)CSC2=NC3=C(C4=CC=CC=C4N3)N=N2)F"
+},
+{
+  "smiles": "C1=CC2=C(C=C1[N+](=O)[O-])C(=CN2)C(=O)C(F)(F)F"
+},
+{
+  "smiles": "CC1=C(C(=O)N(N1C)C2=CC=CC=C2)N=CC3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "CC1=C(C=CC(=C1)Cl)OCC(=O)N=NC2=C(NC3=CC=CC=C32)O"
+},
+{
+  "smiles": "CCC(CC1=C(NC2=CC=CC=C21)C3=CC=C(C=C3)OC)N"
+},
+{
+  "smiles": "CCOC(=O)C1=CC=C(C=C1)NC(=O)C(=O)C2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "CC(=O)C1=C(C(=O)N(C12C3=CC=CC=C3NC2=O)CCC4=CNC5=CC=CC=C54)O"
+},
+{
+  "smiles": "CC(C)OC1=CC=CC(=C1)N2C(=NC3=CC=CC=C3C2=O)CCC4=CNC5=C4C=C(C=C5)Cl"
+},
+{
+  "smiles": "CC1=CC2=C(C=C1)N3CN(CCC3=C2C)C"
+},
+{
+  "smiles": "CN(C)/C=C/1\\\\C2=CC=CC=C2NC1=O"
+},
+{
+  "smiles": "C1=CC=C(C=C1)C(=O)C2=CC3=CC=CC=C3N2"
+},
+{
+  "smiles": "CCOC(=O)C1=C(N(C2=CC(=C(C=C21)OC)Br)C)CN3CCC(CC3)C"
+},
+{
+  "smiles": "C1CCC(CC1)N.C1=CC(=C(C2=C1NC=C2O[C@H]3[C@@H]([C@H]([C@@H]([C@H](O3)C(=O)O)O)O)O)Cl)Br"
+},
+{
+  "smiles": "CC1=CC(=CC=C1)C(=O)N=NC2=C(NC3=CC=CC=C32)O"
+},
+{
+  "smiles": "COC1=C(C=C2C(=C1)C(=CN2)C(=O)C(=O)N)OCC3=CC=CC=C3"
+},
+{
+  "smiles": "C1=CC=C(C=C1)C2=C(C3=CC=CC=C3N2)SC4=NNN=N4"
+},
+{
+  "smiles": "CN1C2=CC=CC=C2C3=C1N=C(N=N3)SCC(=O)N4CCC5=CC=CC=C54"
+},
+{
+  "smiles": "CCOCCN=CC1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "C1=CC=C(C=C1)C2=C(C3=CC=CC=C3N2)SCC4=NNN=N4"
+},
+{
+  "smiles": "CC1=C(C2=C(N1)C=CC(=C2)OCC3=CC=CC=C3)CCN"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C3=C(N2)N=CC=C3"
+},
+{
+  "smiles": "C1=CC=C(C=C1)CNC(=O)C(=O)C2=CN(C3=CC=CC=C32)CC4=CC=CC=C4Cl"
+},
+{
+  "smiles": "C1CN=C(N1)SC2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "C1=CC=C(C=C1)N2C3=CC=CC=C3C(=NC4=CC=CC(=C4)C(F)(F)F)C2=O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CN3C=CN=C3"
+},
+{
+  "smiles": "CC1=CC=C(O1)/C=N/NC(=O)C2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C=NC3=CC=C(C=C3)Br"
+},
+{
+  "smiles": "CC1=C(C2=C(N1)C=CC(=C2)OC)CCN"
+},
+{
+  "smiles": "CC(=O)CC1(C2=C(C=CC(=C2)Br)NC1=O)O"
+},
+{
+  "smiles": "CCN(CC)CC(=O)C1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C[C@@H](CC(=O)O)N"
+},
+{
+  "smiles": "CN(C)CCC1=CNC2=C1C=C(C=C2)F"
+},
+{
+  "smiles": "C1=CC2=C(C(=C1)Br)C(=CN2)C=O"
+},
+{
+  "smiles": "CCOC(=O)C(=O)C1=CNC2=C1C=C(C=C2)OC"
+},
+{
+  "smiles": "CC1=CC2=C(C=C1)NC3C2CN(CC3)C.Cl.Cl"
+},
+{
+  "smiles": "C1=CSC(=C1)C(=O)C2C3=C(C=CC(=C3)Cl)N(C2=O)C(=O)N"
+},
+{
+  "smiles": "C1COCCN1CC2=CNC3=C2C=C(C=C3)C#N"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2C3=C(C=C(C=N3)C(F)(F)F)Cl)/C=C/C(=O)O"
+},
+{
+  "smiles": "C1CCCN(CCC1)CC2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=O)N(C2=O)[C@@H](CC3=CNC4=CC=CC=C43)C(=O)O"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)C1=C(N(C2=CC=CC=C21)C)[Se][Se]C3=C(C4=CC=CC=C4N3C)C(=O)OC(C)(C)C"
+},
+{
+  "smiles": "CNC(=O)C1=C(NC2=CC=CC=C21)[Se][Se]C3=C(C4=CC=CC=C4N3)C(=O)NC"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=C(N2)SSC3=C(C4=CC=CC=C4N3)CC(=O)O)CC(=O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=C(N2)SSC3=C(C4=CC=CC=C4N3)CCC(=O)O)CCC(=O)O"
+},
+{
+  "smiles": "CC1=CC2=C(C=C1)NC(=C2CCC(=O)O)SSC3=C(C4=C(N3)C=CC(=C4)C)CCC(=O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=C(N2)SSC3=C(C4=CC=CC=C4N3)CCC(=O)NCC5=CC(=C(C=C5)C(=O)O)O)CCC(=O)NCC6=CC(=C(C=C6)C(=O)O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C3=C(C(=O)OC3=O)C4=CNC5=CC=CC=C54"
+},
+{
+  "smiles": "CNC(=O)C1=C(N(C2=CC=CC=C21)C)[Se][Se]C3=C(C4=CC=CC=C4N3C)C(=O)NC"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)CCNCC3=CN=CC=C3.Cl.Cl"
+},
+{
+  "smiles": "CC1=CC2=C(C=C1)NC(=C2CCNCC3=CC=CC=N3)C.Cl.Cl"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=C(N2)SSSC3=C(C4=CC=CC=C4N3)CC(=O)O)CC(=O)O"
+},
+{
+  "smiles": "CC1=C2C(=CC=C1)C(=C(N2)SSC3=C(C4=CC=CC(=C4N3)C)CCC(=O)O)CCC(=O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=C(N2)SSC3=C(C4=CC=CC=C4N3)CCC(=O)NCC5=CC=C(C=C5)C(=O)O)CCC(=O)NCC6=CC=C(C=C6)C(=O)O"
+},
+{
+  "smiles": "C1=CC=C(C=C1)C(=O)/C(=C/C2=CNC3=CC=CC=C32)/C#N"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C3=C(N2)N=C(N=N3)SCC4=CC=C(C=C4)Cl"
+},
+{
+  "smiles": "CC(=O)NCCC1=CNC2=C1C=C(C=C2)OCC(=O)O"
+},
+{
+  "smiles": "C1=CC\\\\2=C(C=C1Cl)NC(=O)/C2=C/C3=CNC4=C3C=C(C=C4)Br"
+},
+{
+  "smiles": "CN(C)CC1=CNC2=C1C=C(C=C2)Br"
+},
+{
+  "smiles": "CC1=CC2=C(C=C1)NC(=C2N=O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CCCC(=O)[O-]"
+},
+{
+  "smiles": "CC(C)(C=C)C1=C(C2=C(N1)C=C(C=C2)Br)CCNC"
+},
+{
+  "smiles": "C1=CC=C(C=C1)S(=O)(=O)N2C=C(C3=CC=CC=C32)CO"
+},
+{
+  "smiles": "CNC(CN1CCCC1)C2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "CC1=CC2=C(C=C1)NC(=C2CCNCC3=CC=NC=C3)C.Cl.Cl"
+},
+{
+  "smiles": "CC1=CC2=C(C=CC=C2N1)CC3=C(NC4=CC=CC(=C43)CO)C"
+},
+{
+  "smiles": "CS(=O)(=O)C1=CC2=C(C=C1)C=CN2"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)CC(=O)O"
+},
+{
+  "smiles": "CN1CCN(CC1)C(=O)C2=CC3=C(N2)C=CC(=C3)Cl"
+},
+{
+  "smiles": "C1CN(CCN1)C(=O)C2=CC3=CC=CC=C3N2"
+},
+{
+  "smiles": "B(C1=C2C(=CC=C1)C=CN2)(O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C3=NN=C(C=C3)Cl"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=CN2CC3=CC=C(C=C3)F"
+},
+{
+  "smiles": "CCOC(=O)C1=CC2=CC(=CC(=C2N1)S(=O)(=O)C)F"
+},
+{
+  "smiles": "CN1C=C(C2=CC=CC=C21)CCCC(=O)NN=CC3=CNC4=C3C=C(C=C4)OC"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)N1C=C(C2=CC=CC=C21)/C=C\\\\3/C4=CC=CC=C4NC3=O"
+},
+{
+  "smiles": "CN(C(CN1CCCC1)C2=CNC3=CC=CC=C32)C(=O)OCC4=CC=CC=C4"
+},
+{
+  "smiles": "C1=CC(=CN=C1)C2=C(C3=C(N2)C=CC(=C3)Cl)CCN.Cl"
+},
+{
+  "smiles": "CN1CCCCC1CN2C=CC3=CC=CC=C32"
+},
+{
+  "smiles": "B(C1=CC2=C(N1C(=O)OC(C)(C)C)C=CC(=C2)Cl)(O)O"
+},
+{
+  "smiles": "C1=CC=C(C=C1)S(=O)(=O)N2C=C(C3=CC=CC=C32)C(=O)Cl"
+},
+{
+  "smiles": "C1=CC=C(C=C1)S(=O)(=O)N2C3=CC=CC=C3C=C2C=O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CCC3=CC=NC=C3"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CCCN"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CCNC(=O)CC3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "CC1=CC(=CC(=C1)C2=C(C3=C(N2)C=CC(=C3)C(C)(C)C(=O)O)CCNC(=O)OC(C)(C)C)C"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)N1C=C(C2=CC=CC=C21)CO"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)C(C3=CC=C(C=C3)Cl)NC4=CC=CC=N4"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)C(C3=CC=C(C=C3)OC)C4=C(NC5=CC=CC=C54)C"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)C(C3=CC(=C(C=C3)OC)OC)C4=C(NC5=CC=CC=C54)C"
+},
+{
+  "smiles": "C1CC[C@@H]2[C@H](C1)C[C@@H](N2)C(=O)O"
+},
+{
+  "smiles": "C1CC(NC1)C2=CC3=CC=CC=C3N2"
+},
+{
+  "smiles": "C1CN(CCC1C(=O)O)CC2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(C(=O)N2)(C[C@@H](C(=O)O)N)O"
+},
+{
+  "smiles": "CC(C)(C)C1=CC=C(C=C1)C(C2=CNC3=CC=CC=C32)C4=CNC5=CC=CC=C54"
+},
+{
+  "smiles": "C[C@H]1C2=NC3=CC=CC=C3C(=O)N2[C@@H](C(=O)N1)C[C@]4([C@H]5N[C@H](C(=O)N5C6=CC=CC=C64)C)O"
+},
+{
+  "smiles": "C1CN(CCC1C2=NOC3=C2C=CC(=C3)F)CCCOC4=CC=CC5=C4C=CN5"
+},
+{
+  "smiles": "C1CCN(CC1)C(=O)CN2C=C(C3=CC=CC=C32)C(=O)C(=O)NCCSC4=CNC5=CC=CC=C54"
+},
+{
+  "smiles": "C1=CC(=C2C=CNC2=C1)/C=C/[N+](=O)[O-]"
+},
+{
+  "smiles": "[B-](F)(F)(F)F.CCCCN\\\\1C2=C3C(=C(C=C2)Cl)C=CC=C3/C1=C/C=C/4\\\\CCCC(=C4Cl)/C=C/C5=[N+](C6=C7C5=CC=CC7=C(C=C6)Cl)CCCC"
+},
+{
+  "smiles": "CCOC(=O)C1=CC2=C(O1)C=CC(=C2)N3CCN(CC3)CCCCC4=CNC5=C4C=C(C=C5)C#N.Cl.Cl"
+},
+{
+  "smiles": "C1=CC(=C2C=CNC2=C1)CNCC3=CN=CC=C3"
+},
+{
+  "smiles": "CN1CCC(CC1)C2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "C1CN(CCN1CCCC2=CNC3=C2C=C(C=C3)N4C=NN=C4)CCC5=CC(=CC=C5)F"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C[C@H](C(=O)N[C@H](CC3=CNC4=CC=CC=C43)C(=O)O)N"
+},
+{
+  "smiles": "CCC(C1=CNC2=CC=CC=C21)C3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "C1C(O1)COC2=CC=CC=C2C(=O)NC3=CC=CC4=C3C=CN4"
+},
+{
+  "smiles": "C1COCCN1C(=O)CN2C=C(C3=CC=CC=C32)C(=O)C(=O)NCCC4=CNC5=CC=CC=C54"
+},
+{
+  "smiles": "C1CN(CC2=C1NC3=CC=CC=C23)C(=O)CCCCl"
+},
+{
+  "smiles": "C1CCC2(C1)C3=C(C=CC(=C3)Br)NC2=O"
+},
+{
+  "smiles": "[B-](C1=CC2=CC=CC=C2N1C(=O)OC(C)(C)C)(F)(F)F.[K+]"
+},
+{
+  "smiles": "COC1=C(C2=C(C=C1)NC(=C2)C(=O)NCC(=O)NCCC3=CNC4=CC=CC=C43)OC"
+},
+{
+  "smiles": "C1CN(CCN1C(=O)CCCC2=CNC3=CC=CC=C32)C(=O)CC4=CNC5=CC=CC=C54"
+},
+{
+  "smiles": "COC(=O)C1=CC2=C(N1)C=C(C=C2)OC(F)(F)F"
+},
+{
+  "smiles": "COC1=CC=C(C=C1)CN2C3=C(C=C(C=C3)OC(F)(F)F)C(=O)C2=O"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)CCNCC3=CC=C(C=C3)/C=C/C(=O)OC"
+},
+{
+  "smiles": "CC(C)[C@@H](C(=O)O)NC(=O)C1=CC2=CC=CC=C2N1"
+},
+{
+  "smiles": "C1=CC2=C(C=CN2)C(=C1)OCCN.Cl"
+},
+{
+  "smiles": "C1CN(CC2=C1NC3=C2C=C(C=C3)F)C(=O)CC4=CNC5=CC=CC=C54"
+},
+{
+  "smiles": "B(C1=CC2=C(N1C(=O)OC(C)(C)C)C=C(C=C2)C#N)(O)O"
+},
+{
+  "smiles": "B(C1=CC2=C(N1C(=O)OC(C)(C)C)C(=CC=C2)C(=O)OC)(O)O"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)NC1CCN(CC1)CCC2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)NC1=CC=CC2=C1C=CN2"
+},
+{
+  "smiles": "C1[C@H](C2=C(N1C(=O)C3=CC4=C(N3)C=CC(=C4)NC(=O)C5=CC6=C(N5)C=CC(=C6)NC(=O)CCS)C=C(C7=CC=CC=C72)OP(=O)(O)O)CCl"
+},
+{
+  "smiles": "C1CN(CCC1NC(=O)C2=CC=CC3=C2NC=C3C#N)CCCCC4=CNC5=C4C=C(C=C5)C#N"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)NC1=CC2=CC=CC=C2N1"
+},
+{
+  "smiles": "C1CN(CC2=C1NC3=CC=CC=C23)C(=O)CN4C=CC5=CC=CC=C54"
+},
+{
+  "smiles": "COC1=CC2=C(C=C1)NC3=C2CN(CC3)C(=O)CCN4C=CC5=CC=CC=C54"
+},
+{
+  "smiles": "CCC1=C2C(=CC=C1)C3=C(N2)C(OCC3)(CC(=O)O)C(C)C"
+},
+{
+  "smiles": "[2H]C1=C(C(=C2C(=C1[2H])C(=C(N2)[2H])C([2H])([2H])C(=O)O)[2H])[2H]"
+},
+{
+  "smiles": "CC1(C(=[N+](C2=C1C3=CC=CC=C3C=C2)C)C=CC=CC=C4C(C5=C(N4CCCCCC(=O)ON6C(=O)CCC6=O)C=CC7=CC=CC=C75)(C)C)C.[Cl-]"
+},
+{
+  "smiles": "B(C1=CN(C2=C1C=CC(=C2)C#N)C(=O)OC(C)(C)C)(O)O"
+},
+{
+  "smiles": "CC1(C(=[N+](C2=C1C3=CC=CC=C3C=C2)CC4=CC=C(C=C4)C(=O)O)/C=C/C5=C(/C(=C/C=C/6\\\\C(C7=C(N6CC8=CC=C(C=C8)C(=O)O)C=CC9=CC=CC=C97)(C)C)/CCC5)Cl)C.[Br-]"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=CC=C2OC(=O)C3=CN(C4=CC=CC=C43)CC5=CC=C(C=C5)F"
+},
+{
+  "smiles": "CC1=C(SC(=N1)N)C(=O)N/N=C/C2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "C[C@@H]1CN(C(=O)C2=C(C3=C(N12)C(=C(C=C3)Cl)C4=C(N(N=C4C)C)C)CCCOC5=CC(=C(C(=C5)C)Cl)C)C6=CN(C7=C6C=C(C=C7)C(=O)O)C"
+},
+{
+  "smiles": "COCCN1C=CC2=C1C=CC=C2OCC(=O)NCCC3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "COCCN1C=CC2=C1C=CC=C2OCC(=O)NCCC3=CNC4=C3C=C(C=C4)OC"
+},
+{
+  "smiles": "COCCN1C=CC2=C1C=CC=C2OCC(=O)NC3=C4C=CN(C4=CC=C3)CCOC"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)NC(CC1=CNC2=C1C=CC=C2F)C(=O)O"
+},
+{
+  "smiles": "C1CNC2(CCN(CC2)CC3=CC=CC=C3)C4=C1C5=CC=CC=C5N4.Cl.Cl"
+},
+{
+  "smiles": "CC1CC2=CC=CC=C2[N+]1=CC=C3C(C4=CC=CC=C4N3C)(C)C.[Cl-]"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)NC1=CC2=C(C=C1)NC=C2"
+},
+{
+  "smiles": "CCC1C2CC3C4(CC(C2CO3)N1)C5=CC=CC=C5N(C4=O)OC"
+},
+{
+  "smiles": "CC1=CC2=C(C=C1)NC3=C2NC=NC3=S"
+},
+{
+  "smiles": "COC1=CC=C(C=C1)C(C[N+](=O)[O-])C2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "CN(C)CCCN1C=CC2=CC=CC=C21"
+},
+{
+  "smiles": "CC(CN=CC1=C(NC2=CC=CC=C21)O)C3=CC=CC=C3"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C=NCCO"
+},
+{
+  "smiles": "CC1=CC2=C(C=C1)NC(=C2CCN)C"
+},
+{
+  "smiles": "CC(C)[Si](C(C)C)(C(C)C)N1C=CC2=CC=CC=C21"
+},
+{
+  "smiles": "C1=CC=C(C=C1)COC2=CC3=C(C=C2)NC=C3CC#N"
+},
+{
+  "smiles": "CC1C2=C(C3=C(N2CCN1)C=CC(=C3)C)C.Cl"
+},
+{
+  "smiles": "CSC1=NC2=C(C3=CC=CC=C3N2)N=N1"
+},
+{
+  "smiles": "CNS(=O)(=O)/C=C/C1=CC2=C(C=C1)NC=C2"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)C(C3=CC=CC=C3OCC4=CC=CC=C4Cl)C5=C(NC6=CC=CC=C65)C"
+},
+{
+  "smiles": "C1=CC=C(C=C1)CC(C2=CC=CC=C2)NCC3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "CC1=C(NC2=C1C=C(C=C2)N)C"
+},
+{
+  "smiles": "CC(C(=O)O)NC(=O)CC1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "C1COCCN1CN2C3=CC=CC=C3C(=O)C2=O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=C(N2)CO"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C(=O)CC#N"
+},
+{
+  "smiles": "C1=CC(=C2C=CNC2=C1)CCN"
+},
+{
+  "smiles": "C1CN(CCN1CC2=CC=C(C=C2)Br)CC3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "CN1C2=C(C=C(C=C2)Br)C3=NNC(=S)N=C31"
+},
+{
+  "smiles": "C1CN(CC2=C1NC3=CC=CC=C23)CC4=CC=CC=C4"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=O)C(=N2)C3=C(NC4=C3C=C(C=C4)I)O"
+},
+{
+  "smiles": "CN1CCC2=C(C1)C3=C(N2)C=CC(=C3)C(=O)O.Cl"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)C(C3=CC=CC=C3)C4=C(NC5=CC=CC=C54)C"
+},
+{
+  "smiles": "CS(=O)(=O)NC1=CC=C(C=C1)CC2=NOC(=N2)C3=CC4=C(C=C3)NC=C4CCN"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=O)C(=O)N2CC3=CC=C(C=C3)Cl"
+},
+{
+  "smiles": "CC(C)(CC1=CNC2=C1C=C(C=C2)Cl)N"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CSSCC3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "COC(=O)C(CC1=CNC2=CC=CC=C21)O"
+},
+{
+  "smiles": "CN1CCN(CC1)C(=O)C2=CC3=CC=CC=C3N2"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)C(C#N)(C#N)C3C(=O)C4=CC=CC=C4C3=O"
+},
+{
+  "smiles": "C1=CC=C(C=C1)C(C2=CC=CC=C2)(C3=CC4=CC=CC=C4N3)O"
+},
+{
+  "smiles": "C1[C@@H](N(CC2=C1C3=CC=CC=C3N2)C(=O)OCC4C5=CC=CC=C5C6=CC=CC=C46)C(=O)O"
+},
+{
+  "smiles": "C1=CC=C(C=C1)OC2=CC=CC(=C2)CSC3=NC4=C(C5=CC=CC=C5N4)N=N3"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C(=O)CC3(C4=CC=CC=C4NC3=O)O"
+},
+{
+  "smiles": "CCCCCCCCCCCCCCCCCCCCCC(=O)NCCC1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "C1COCCN1C2=CC(=CC(=C2)C(=O)NC3=CC4=C(C=C3)C=CN4CCC5=CC=NC=C5)F"
+},
+{
+  "smiles": "C1CN([C@@H](CN1)CC2=CNC3=CC=CC=C32)C(=O)C4=CC(=CC(=C4)C(F)(F)F)C(F)(F)F"
+},
+{
+  "smiles": "COC1=CC=C(C2=CC=CC=C21)C(=O)C3=CN(C4=CC=CC=C43)CCN5CCOCC5"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)C3CCC(CC3)N4CCN(CC4)C5=CC=CC6=C5C=CN6"
+},
+{
+  "smiles": "C1=CC=C(C=C1)CN2C3=CC=CC=C3C(=C2O)N=NC(=O)C4=CC=CC5=C4NC=C5"
+},
+{
+  "smiles": "CN(C)C1=CC=C(C=C1)/C=C/2\\\\C=NC3=CC=CC=C32"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)/C=C/C3=NC4=CC=CC=C4C(=O)N3C5=CC=C(C=C5)[N+](=O)[O-]"
+},
+{
+  "smiles": "CC1=CC=C(C=C1)CN2C=C(C3=CC=CC=C32)SCCNC(=O)C(=O)C4=CNC5=CC=CC=C54"
+},
+{
+  "smiles": "CCC1(C2=C(CCO1)C3=CC=CC=C3N2)CC(=O)O"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)C(C3=C(C(=CC(=C3)Cl)OC)OC)C4=C(NC5=CC=CC=C54)C"
+},
+{
+  "smiles": "C1=CC2=C(C=C1Br)C(=CN2)CCN.Cl"
+},
+{
+  "smiles": "CN=C(N)NC(=O)C1=CC2=C(N1)C=C(C=C2)O.CN=C(N)NC(=O)C1=CC2=C(N1)C(=CC=C2)O.CN=C(N)NC(=O)C1=CC2=C(N1)C=CC(=C2)O.CN(C)CCCN=C(N)NC(=O)C1=CC2=C(C=CC=C2N1)C(F)(F)F"
+},
+{
+  "smiles": "B1(OC(C(O1)(C)C)(C)C)C2=CN(C3=CC=CC=C23)[Si](C(C)C)(C(C)C)C(C)C"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)NC(C)(C)C(=O)N[C@H](CC1=CNC2=CC=CC=C21)C(=O)O"
+},
+{
+  "smiles": "B(C1=CC2=C(N1C(=O)OC(C)(C)C)C=CC=C2Cl)(O)O"
+},
+{
+  "smiles": "COC(=O)[C@H](CC1=CNC2=CC=CC=C21)NC(=O)CCCC3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "CCCCCN1C=C(C2=CC=CC=C21)C(=O)CC3=CC=CC=C3C"
+},
+{
+  "smiles": "C[C@@H](C(=O)OC1=CNC2=C1C(=C(C=C2)Br)Cl)N.C(=O)(C(F)(F)F)O"
+},
+{
+  "smiles": "C1=CC=C(C=C1)S(=O)(=O)N2C=CC3=C(C=CC=C32)N"
+},
+{
+  "smiles": "CC(=O)N1C=C(C2=C1C=CC(=C2)Br)C[C@H]3CCCN3C"
+},
+{
+  "smiles": "CC1=CC2=C(N1C)C(=O)CCC2"
+},
+{
+  "smiles": "C1=CC2=C(C=CN2)C=C1CC(=O)O"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)NC1=CC=CC2=C1C(=CN2)C(=O)O"
+},
+{
+  "smiles": "COC1=CC2=C(C=C1)NC=C2CCNC(=O)C3=CC(=O)C=CO3"
+},
+{
+  "smiles": "B1(OC(C(O1)(C)C)(C)C)C2=CC3=C(C=C2)NC(=C3)C(F)(F)F"
+},
+{
+  "smiles": "C1C[C@@H]2C(=O)N[C@@H](C(=O)N[C@H](C(=O)N3CCC[C@@H]3C(=O)N[C@@H](C(=O)N[C@H](C(=O)N[C@@H](C(=O)N4CCC[C@@H]4C(=O)N[C@@H](C(=O)N[C@H](C(=O)N5CCC[C@@H]5C(=O)N[C@@H](C(=O)N[C@H](C(=O)N[C@@H](C(=O)N2C1)CC6=CC7=CC=CC=C7N6)CCCCN)CCC(=O)N)CC8=CC9=CC=CC=C9N8)CC1=CC2=CC=CC=C2N1)CC1=CC2=CC=CC=C2N1)CCCCN)CCC(=O)N)CC1=CC2=CC=CC=C2N1)CC1=CC2=CC=CC=C2N1"
+},
+{
+  "smiles": "CC(C)N(C)CCC1=CNC2=C1C(=CC=C2)OC(=O)C"
+},
+{
+  "smiles": "CCN1C(=O)C2=C(C3=CC=CC=C3N2)N=C1SCC(=O)NC4=CC=C(C=C4)C(=O)C"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)/C=C/C(=O)[O-].[Na+]"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CC(=O)[O-].[Na+]"
+},
+{
+  "smiles": "CC(C)(C)OC(=O)N1CCC2=C1C=CC3=C2C=C(N3)C(=O)O"
+},
+{
+  "smiles": "B(C1=CC2=C(N1C(=O)OC(C)(C)C)C=CC(=C2)OC(F)(F)F)(O)O"
+},
+{
+  "smiles": "CC1=CN(C(=O)NC1=O)[C@H]2C[C@@H]([C@H](O2)COP(=O)(O)OCCCCCCNC(=O)C3=CC4=C(N3)C=CC5=C4CCN5C(=O)C6=CC7=C(N6)C=CC8=C7CCN8C(=O)C9=CC1=C(N9)C=CC2=C1CCN2C(=O)N)O"
+},
+{
+  "smiles": "CSC1=CC=CC(=C1)NCC2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "CN1CCC[C@@H]1CC2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "CC1(C(=[N+](C2=C1C3=CC=CC=C3C=C2)CCCS(=O)(=O)[O-])/C=C/C=C/C=C/4\\\\C(C5=C(N4CCCS(=O)(=O)[O-])C=CC6=CC=CC=C65)(C)C)C.[Na+]"
+},
+{
+  "smiles": "CC1=CC=C(C=C1)CN2C3=CC=CC=C3C(=C2C(=O)O)CNCC4=CC(=CC=C4)Cl"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CC(=O)NC(CCC(=O)O)C(=O)O"
+},
+{
+  "smiles": "CCCCCN1C=C(C2=CC=CC=C21)C(=O)C3C(C3(C)C)(C)C"
+},
+{
+  "smiles": "CC1=CC2=C(C=C1)NC3=C2CN(CC3)C(=O)OC(C)(C)C"
+},
+{
+  "smiles": "COC(=O)COC1=CC2=C(C=C1)NC=C2"
+},
+{
+  "smiles": "COC1=CC=CC=C1CC(=O)C2=CN(C3=CC=CC=C32)CCC4CCCCC4"
+},
+{
+  "smiles": "C1COCCC1CN2C=C(C3=C2C(=CC=C3)Cl)C(=O)O"
+},
+{
+  "smiles": "CNCCC1=CNC2=C1C=C(C=C2)CS(=O)(=O)N3CCCC3"
+},
+{
+  "smiles": "[B-](F)(F)(F)F.CCCCN\\\\1C2=CC=CC3=C2C(=CC=C3)/C1=C/C=C/C=C/C4=[N+](C5=CC=CC6=C5C4=CC=C6)CCCC"
+},
+{
+  "smiles": "COC1=C(C=CC(=C1)OCC2=CC=CC=N2)/C=C/C3=CC(=NN3)/C=C/C4=CC5=C(C=C4)C=CN5"
+},
+{
+  "smiles": "CN1CCC(CC1)C2=CNC3=CC=CC=C32.Cl"
+},
+{
+  "smiles": "CC1=CC=C(C=C1)S(=O)(=O)[O-].CC1(C(=[N+](C2=C1C3=CC=CC=C3C=C2)C)C=CC4=C(C(=CC=C5C(C6=C(N5C)C=CC7=CC=CC=C76)(C)C)CCC4)Cl)C"
+},
+{
+  "smiles": "CC1=CSC2=C(C=C3C(=C12)[C@@H](CN3C(=O)C4=CC5=C(N4)C=CC(=C5)NC(=O)C6=CC7=CC=CC=C7N6)CCl)O"
+},
+{
+  "smiles": "C[C@H]1[C@@H](C[C@H]([C@@H](O1)O[C@H](C)CCCCCCCCCC(=O)O)O)OC(=O)C2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CCCC(=O)O[C@H]3[C@@H]([C@H]([C@@H]([C@H](O3)CO)O)O)O"
+},
+{
+  "smiles": "C[C@H]1[C@@H](C[C@H]([C@@H](O1)O[C@H](C)CCCCCCCC(=O)O)O)OC(=O)C2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "CSC1=CC2=C(C=C1)NC=C2C3CN4CCC3CC4.C1CN2CCC1C(C2)C3=CNC4=C3C=C(C=C4)C(F)(F)F.C1CN2CCC1C(C2)C3=CNC4=C3C=C(C=C4)F.C1CN2CCC1C(C2)C3=CNC4=C3C=C(C=C4)Cl"
+},
+{
+  "smiles": "CC(C)C1=CC=C(C=C1)C2=CC3=C(C=CC=C3N2)C(=O)N.C1=CC=C(C=C1)C2=CC=C(C=C2)C3=CC4=C(C=CC=C4N3)C(=O)N.C1=CC(=C2C=C(NC2=C1)C3=CC=C(C=C3)C(F)(F)F)C(=O)N.C1=CC(=C2C=C(NC2=C1)C3=CC=C(C=C3)F)C(=O)N"
+},
+{
+  "smiles": "B(C1=C(C2=CC=CC=C2N1C(=O)OC(C)(C)C)C)(O)O"
+},
+{
+  "smiles": "C1=CC=C(C=C1)NC2=NC(=C(S2)/C=C/3\\\\C=NC4=CC=CC=C43)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CC(=O)N[C@@H](CC(=O)O)C(=O)O"
+},
+{
+  "smiles": "CCCC1=C2C(=CC=C1)C(=C(N2)C(=O)O)C3=CC=C(C=C3)F.COC1=CC=CC2=C1NC(=C2C3=CC=C(C=C3)F)C(=O)O.C1=CC2=C(C(=C1)C(F)(F)F)NC(=C2C3=CC=C(C=C3)F)C(=O)O"
+},
+{
+  "smiles": "CN1CCC[C@@H]1CC2=CNC3=C2C=C(C=C3)Br"
+},
+{
+  "smiles": "CC(C)C[C@@H](C(=O)O)NC(=O)C1=CC(=C(C=C1)NC(=O)[C@H](CC2=CNC3=CC=CC=C32)NC(=O)CCC(=O)NCCOCCNC(=O)CCC(=O)N[C@@H](CC4=CNC5=CC=CC=C54)C(=O)NC6=C(C=C(C=C6)C(=O)N[C@@H](CC(C)C)C(=O)O)OCCC7=CNC8=CC=CC=C87)OCCC9=CNC1=CC=CC=C19"
+},
+{
+  "smiles": "CNCC1C(C2=C(N1)C=CC(=C2)C3=C(NC4=CC=CC=C43)NS(=O)(=O)C5=CN(C=N5)C6C=CC7=CC=CC=C67)C8=C(C9=CC=CC=C9N8)C1=CC(=CC=C1)C(F)(F)F"
+},
+{
+  "smiles": "C1CN(C2=C1C3=C(C=C2)NC=C3C(=O)N4C[C@H]5C[C@@]56C4=CC(=O)C7=CC=CC=C67)C(=O)C8=CC9=C(N8)C=CC1=C9CCN1C(=N)O"
+},
+{
+  "smiles": "CCN1C2=C(C=C(C=C2)S(=O)(=O)N3CCOCC3)/C(=C/C4=CN(C5=CC=CC=C54)CCOC6=CC=CC=C6)/C1=O"
+},
+{
+  "smiles": "C1COC2(O1)C3=CC=CC=C3N(C2=O)CCCCN4C5=CC=CC=C5C6(C4=O)OCCO6"
+},
+{
+  "smiles": "CC(CCC=C(C)C)CC(N1C=CC2=CC=CC=C21)N3C=CC4=CC=CC=C43"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)C(=O)CC3(C4=CC=CC=C4NC3=O)O"
+},
+{
+  "smiles": "CSC1=CC=C(C=C1)/C=C/C(=O)NCCC2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "C1=CC(=CC2=C1C=CN2)[N+](=O)[O-]"
+},
+{
+  "smiles": "C1=CC2=C(C=CN2)C(=C1)O"
+},
+{
+  "smiles": "CN(CC1=CC=CC=C1)CC2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=CN2CCC#N"
+},
+{
+  "smiles": "CC1=CC=C(C=C1)S(=O)(=O)NCCC2=C(NC3=CC=CC=C32)C4=CC=C(C=C4)OC"
+},
+{
+  "smiles": "COC1=CC2=C(C=C1)NC=C2CCNC(=O)CC3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "C1=CC=C(C=C1)CN2C=CC3=C2C=CC(=C3)/C=C/[N+](=O)[O-]"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=CC3=C2C4=C(N3)C5=CC=CC=C5C(=O)O4"
+},
+{
+  "smiles": "CC(=O)O.CN1C=C(C2=CC=CC=C21)C3=C(C(=O)NC3=O)C4=CN(C5=CC=CC=C54)CCCN"
+},
+{
+  "smiles": "CN1C2=CC=CC=C2C3=C1C(=O)N(CC3)CCCCN4CCN(CC4)C5=CC=CC=C5"
+},
+{
+  "smiles": "CCN\\\\1C2=C(C=C(C=C2)CC(=O)ON3C(=O)CCC3=O)C(/C1=C/C=C/C=C/C4=[N+](C5=C(C4(C)C)C6=CC=CC=C6C=C5)CCCCS(=O)(=O)[O-])(C)C"
+},
+{
+  "smiles": "CCOC(=O)C1=NC=C2C(=C1C)C3=C(N2)C=CC=C3OC(C)C"
+},
+{
+  "smiles": "COC(=O)C1=CC=CC2=C1NC=C2"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)SCCN"
+},
+{
+  "smiles": "CC1=CC=C(C=C1)CN2CCN(CC2)CC3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=C(N2)C3=CC=CS3)SCC(=O)O"
+},
+{
+  "smiles": "CC1=C(C2=C(C=C1)NC(=C2N=NC3=C4C(=NC3=O)C=CC(=C4Br)C)O)Br"
+},
+{
+  "smiles": "C1CCCN(CC1)CC2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "C1=C(C=C(C2=C1C(=O)C(=O)N2)Cl)Cl"
+},
+{
+  "smiles": "CN1C2=C(C=C(C=C2)S(=O)(=O)N3CCOCC3)/C(=C/C4=CN(C5=CC=CC=C54)CC6=CC=CC7=CC=CC=C76)/C1=O"
+},
+{
+  "smiles": "COC1=CC2=C(C=C1)NC=C2C3CCC(CC3)N4CCN(CC4)C5=CC=CC6=C5C=CN6"
+},
+{
+  "smiles": "CC1CCC2=C(N1CC(=O)N3CCC4=C(C3)C5=C(N4)C=CC(=C5)C)C=CC(=C2)F"
+},
+{
+  "smiles": "CN(C)C1=CC=C(C=C1)C(CN)C2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CC(C(=O)O)NS(=O)(=O)C3=C(C(=CC=C3)Cl)Cl"
+},
+{
+  "smiles": "CCCC1=NN2C(=N)/C(=C/C3=CN(C4=CC=CC=C43)CCOC5=CC=CC=C5)/C(=O)N=C2S1"
+},
+{
+  "smiles": "CC(=O)[O-].CC1(C2=CC=CC=C2[N+](=C1C=CC=C3C(C4=CC=CC=C4N3C)(C)C)C)C"
+},
+{
+  "smiles": "CC1(C2=CC=CC=C2N3C1(NC(=O)CC3)/C=C/C4=CNC5=CC=CC=C54)C"
+},
+{
+  "smiles": "C1=CC2=C(C=C1Cl)C(=O)C(=O)N2"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(OC2=O)C3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "C1=CC=C(C=C1)C(=O)CC(C2=CNC3=CC=CC=C32)C(=O)O"
+},
+{
+  "smiles": "C1CCC2=C(C1)C=C(N2)C(=O)O"
+},
+{
+  "smiles": "C1=CC=C(C=C1)C2=C(C3=CC=CC=C3N2)SCC(=O)O"
+},
+{
+  "smiles": "C1CN(CCN1CC2=CNC3=CC=CC=C32)CC4=CNC5=CC=CC=C54"
+},
+{
+  "smiles": "CC1=CC(=CC=C1)N2C(=NNC2=S)C3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "C1CCC(CC1)NCC2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C=NC3=CC=C(C=C3)O"
+},
+{
+  "smiles": "C1CC(=O)C2=C1C3=CC=CC=C3N2"
+},
+{
+  "smiles": "C1CCN(C1)C(=O)CN2C=C(C3=CC=CC=C32)C=O"
+},
+{
+  "smiles": "C1=CC=C(C(=C1)CN2C=C(C3=CC=CC=C32)C=O)F"
+},
+{
+  "smiles": "CS(=O)(=O)C1=CC2=C(C=C1)NCC2"
+},
+{
+  "smiles": "CCOC(=O)/C(=C/C1=CNC2=CC=CC=C21)/C#N"
+},
+{
+  "smiles": "CC1=C(N=C(S1)N)C2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C3=CSC(=N3)C4=CN=CC=C4"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C3=CSC(=N3)C4=CC=NC=C4"
+},
+{
+  "smiles": "CN(C)/C=C/1\\\\C=C2C(=O)C3=CC=CC=C3N2C1=O"
+},
+{
+  "smiles": "CCOC(=O)C1=CC2=CC=CC=C2N1CC#N"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)/C=C\\\\3/C4=CC=CC=C4NC3=O"
+},
+{
+  "smiles": "COC1=CC=CC=C1CNCC2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "CC1(CC(=CC(=O)C1)NCCC2=CNC3=CC=CC=C32)C"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)C[C@@H](CC(=O)O)N.Cl"
+},
+{
+  "smiles": "CCCCSC1=NN=C(N1C)C2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "CC(=O)N1C=CC(C=C1)C2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "C1CC2(CC=C1C3=CNC4=CC=CC=C43)OCCO2"
+},
+{
+  "smiles": "CC1=CC2=C(C=C1)NC(=O)C2(CC(=O)C3=CC=C(S3)C)O"
+},
+{
+  "smiles": "CS(=O)(=O)N1CCN(CC1)CC2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2CC3=CC(=CC=C3)F)C=O"
+},
+{
+  "smiles": "C1=CC=C(C=C1)C2=C(C3=CC=CC=C3N2)[C@H](C[N+](=O)[O-])C4=CC=CC=C4"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)CC3=NC4=CC=CC=C4N3"
+},
+{
+  "smiles": "CCOC(=O)C1=C2CCCN2C3=C1C=C(C=C3)OC(=O)C"
+},
+{
+  "smiles": "C1COCCN1C(=O)C(=O)C2=C(NC3=CC=CC=C32)C4=CC=CC=C4"
+},
+{
+  "smiles": "CN1C(=NN=C1SCC(=O)N2CCCC2)C3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "CCOC(=O)C1=CC2=C(N1)C=CC(=C2)OC(F)(F)F"
+},
+{
+  "smiles": "CCOC(=O)C1=CC2=C(N1)C=CC=C2OCC3=CC=CC=C3"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)SCCC(=O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)/C(=C/N(C3=CC=C(C=C3)Br)O)/C=N2"
+},
+{
+  "smiles": "C1=CC2=C(C=CC3=C2C(=C1)C(=O)N3)CNC(=O)C4=CC=CS4"
+},
+{
+  "smiles": "CC(C)C1=CC=C(C=C1)C(=O)CC(C2=CNC3=CC=CC=C32)C(=O)O"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2CC3=CC=C(C=C3)Br)C=O"
+},
+{
+  "smiles": "COC1=CC2=C(C=C1)C(=CN2)CC#N"
+},
+{
+  "smiles": "C1C(=O)N(C2(S1)C3=CC=CC=C3NC2=O)C4=CC=C(C=C4)F"
+},
+{
+  "smiles": "C1=CC=C(C=C1)NC(=S)NCCC2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "CC1=CC=CC=C1OCCN2C=C(C3=CC=CC=C32)C(=O)C(=O)N4CCOCC4"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=C(N2)C3=CC=CC=C3O"
+},
+{
+  "smiles": "C1[C@H](O1)COC2=CC=CC3=C2C=CN3"
+},
+{
+  "smiles": "COC1=CC=C(C=C1)C2=CC3=CC=CC=C3N2CC(CN(CC=C)CC=C)O"
+},
+{
+  "smiles": "CC1=CC\\\\2=C(C=C1)N(C(=O)/C2=N\\\\OC(=O)CCCl)CC3=CC(=CC=C3)C(F)(F)F"
+},
+{
+  "smiles": "CC1=CC(=CC=C1)OCCN2C=C(C3=CC=CC=C32)/C=C\\\\4/C(=N)N5C(=NC4=O)SC(=N5)C(C)C"
+},
+{
+  "smiles": "COC1=CC=C(C=C1)C2=CSC(=N2)C3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)C(C3=C(C=CC(=C3)OC)OC)C4=C(NC5=CC=CC=C54)C"
+},
+{
+  "smiles": "CCOC(=O)C1=C(SC2=C1CCCC2)NC(=O)CSC3=NN=C(N3C)C4=CNC5=CC=CC=C54"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CCNCC3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "CN(C(=O)[C@@H]([C@H](CC1=CC=CC=C1)NC(=O)C2=CC3=C(N2)C=CC(=C3)Cl)O)OC"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)O[C@H]3[C@@H]([C@H]([C@H]([C@H](O3)CO)O)O)O"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)C3(C4=CC=CC=C4N(C3=O)CC5=CC=CC=C5Cl)C6=C(NC7=CC=CC=C76)C"
+},
+{
+  "smiles": "C1CCC2=C([C@H](C1)C(=O)N)NC3=C2C=C(C=C3)Cl"
+},
+{
+  "smiles": "CC1=CC=C(C=C1)S(=O)(=O)/C(=C/C2=CNC3=CC=CC=C32)/C#N"
+},
+{
+  "smiles": "C1COCCN1C(=O)CN2C=C(C3=CC=CC=C32)/C=C/4\\\\C5=CC=CC=C5NC4=O"
+},
+{
+  "smiles": "C1COCCN1C(=S)C2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "C1=CC=C(C=C1)C(C2=CC=CC=C2)(C(=O)N=NC3=C(NC4=CC=CC=C43)O)O"
+},
+{
+  "smiles": "CC(C)C1=NN2C(=N)/C(=C/C3=CN(C4=CC=CC=C43)CCOC5=CC=CC=C5)/C(=O)N=C2S1"
+},
+{
+  "smiles": "CCCC1=C(C2=CC=CC=C2N1)C3=C(NC4=CC=CC=C43)CCC"
+},
+{
+  "smiles": "C1CC(OC1)CNC(=O)CN2C=C(C3=CC=CC=C32)/C=C/4\\\\C5=CC=CC=C5NC4=O"
+},
+{
+  "smiles": "CCOC(=O)[C@H](C(C)(C)C)NC(=O)C1=CN(C2=CC=CC=C21)CCCCCF"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)C(CN3CCN(CC3)C4=CC=CC(=C4)C(F)(F)F)O"
+},
+{
+  "smiles": "CC1=CC2=C(C=C1)NC3=C2CN(CC3)C(=O)CN4CCN(CC4)C5=CC=CC=C5"
+},
+{
+  "smiles": "COC1=CC=CC=C1NC(=O)N2CCC3=C(C2)C4=C(N3)C=CC(=C4)F"
+},
+{
+  "smiles": "C1CCNC(C1)CCN2C=C(C3=CC=CC=C32)C4=C(C(=O)NC4=O)C5=CNC6=CC=CC=C65"
+},
+{
+  "smiles": "C1=CC=C(C=C1)C2=C(NC3=CC=CC=C32)C4=CC=CC=C4"
+},
+{
+  "smiles": "CN1C(=O)C2(N(C(=O)C1(SS2)CC3=CN(C4=CC=CC=C43)C56CC78C(=O)N(C(C(=O)N7C5NC9=CC=CC=C69)(SS8)CO)C)C)CO"
+},
+{
+  "smiles": "CCOC(=O)C1=C(N(C2=C1C(=C(C=C2)OC)NC(=O)CN3CCSCC3)C)C"
+},
+{
+  "smiles": "CC1=CC2=C(C=C1)NC3=C2CN(CC3)C(=O)CN4CCSCC4"
+},
+{
+  "smiles": "CC1=C(C2=C(N1)C=CC(=C2)Cl)CC(=O)O"
+},
+{
+  "smiles": "COC1=CC=CC=C1NC(=O)N2CCC3=C(C2)C4=C(N3)C=CC(=C4)Cl"
+},
+{
+  "smiles": "CCOC(=O)C1=C(N(C2=C1C(=C(C=C2)OC)NC(=O)CN3CCCCC3)C)C"
+},
+{
+  "smiles": "CCCCC1=C(N(N=C1C)C2=NC3=C(C4=CC=CC=C4N3C)N=N2)C"
+},
+{
+  "smiles": "COC1=CC2=C(C=C1)NC3=C2N=CN(C3=O)CC4=CC=CO4"
+},
+{
+  "smiles": "C1CN(CCN1CC(C2=CNC3=CC=CC=C32)O)C4=CC=CC(=C4)C(F)(F)F"
+},
+{
+  "smiles": "CC1=CC2=C(C=C1)NC(=C2NC(=O)CN3CCN(CC3)C4=CC=CC(=C4C)C)C(=O)O"
+},
+{
+  "smiles": "CCOC(=O)CC1=C(NC2=C1C=C(C=C2)OC)C"
+},
+{
+  "smiles": "C1CN(CCC12OCCO2)CC(=O)C3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "CCC1=CC=C(C=C1)CNCCC2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "C1CN(CCC1(C2=CC(=CC=C2)C(F)(F)F)O)C3=NC=NC4=C3NC5=C4C=C(C=C5)F"
+},
+{
+  "smiles": "C1=CC2=C(C(=C1)Cl)C3=C(N2)C(=O)N(C=N3)CC4=CC=NC=C4"
+},
+{
+  "smiles": "CC1=CC2=C(C=C1)NC(=C2NC(=O)CCN3CCN(CC3)CC4=CC5=C(C=C4)OCO5)C(=O)OC"
+},
+{
+  "smiles": "C1=CC2=C(C(=C1)Cl)C(=C(N2)C3=NC4=C(C3=O)C(=CC=C4)Cl)O"
+},
+{
+  "smiles": "CCN1CCCC1CNC2=NC=NC3=C2NC4=C3C=C(C=C4)Cl"
+},
+{
+  "smiles": "COC1=CC2=C(C=C1)C(=C(N2)C(=O)OC)NC(=O)CCN3CCCCC3"
+},
+{
+  "smiles": "CN1C2=C(C=C(C=C2)OC)C3=C1C(=O)N(C=N3)CC4=CC=CO4"
+},
+{
+  "smiles": "C1COCCN1CCN2C=NC3=C(C2=O)NC4=CC=CC=C43"
+},
+{
+  "smiles": "C1CN(CCN1C2=NC=NC3=C2NC4=CC=CC=C43)C(=O)C5=CC=CO5"
+},
+{
+  "smiles": "CC12CCN(C1N(C3=C2C=C(C=C3)OC(=O)NC)C)C"
+},
+{
+  "smiles": "CC1(CCC(CC1)C(C)(C)NCC(COC2=CC=CC3=C2C=CN3)O)NC(=O)CBr"
+},
+{
+  "smiles": "C1CN(CCN1CC2=CC3=C(C=C2)OCO3)C4=NC=NC5=C4NC6=C5C=C(C=C6)F"
+},
+{
+  "smiles": "CC1CN(CCN1C2=CC(=CC=C2)OC)C3=NC=NC4=C3NC5=CC=CC=C54"
+},
+{
+  "smiles": "CN1C2CCC1CC(C2)OC(=O)C3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "C1CCC2=C(C1)C=C(N2)C=C3C4=C(C=CC(=C4)Br)NC3=O"
+},
+{
+  "smiles": "C1CCN(CC1)C(=O)CN2CCC3=C(C2)C4=CC=CC=C4N3"
+},
+{
+  "smiles": "CC1=CC2=C(C=C1)NC3=C2CN(CC3)C(=O)CN4CCN(CC4)C5=CC=CC=N5"
+},
+{
+  "smiles": "COC1=CC2=C(C=C1)C3=C(N2)C(=O)N(C=N3)CC4CCCO4"
+},
+{
+  "smiles": "C1CC(OC1)CNC2=NC=NC3=C2NC4=CC=CC=C43"
+},
+{
+  "smiles": "CC(C)CCN1C=NC2=C(C1=O)NC3=C2C(=CC=C3)Cl"
+},
+{
+  "smiles": "CCCC(=O)OC1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "CN1C2=C(C=C(C=C2)F)C3=C1C(=O)N(C=N3)CCN4CCOCC4"
+},
+{
+  "smiles": "CC1=CC(=NC(=N1)NC(=NCCC2=CNC3=CC=CC=C32)NC(=O)C4=CC=CO4)C"
+},
+{
+  "smiles": "C1=CC(=CC2=C1C=CN2)C#N"
+},
+{
+  "smiles": "CC1=NC2=C(S1)N(C3=C2C=C(C=C3)F)CC(=O)OC"
+},
+{
+  "smiles": "COC1=CC=CC=C1N2CCN(CC2)CCC(=O)NC3=C(NC4=C3C(=CC=C4)OC)C(=O)OC"
+},
+{
+  "smiles": "CCOC1=CC2=C(C=C1)NC3=C2N=CN=C3N4CCN(CC4)C5=CC=CC=N5"
+},
+{
+  "smiles": "CC(C)OCCCNC1=NC=NC2=C1NC3=C2C=C(C=C3)F"
+},
+{
+  "smiles": "COC(=O)C1=C(C2=CC=CC=C2N1)NC(=O)CN3CCN(CC3)CC4=CC5=C(C=C4)OCO5"
+},
+{
+  "smiles": "CCCC(=O)C1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "CCC(=O)C1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "CCOC(=O)C1=CC2=C(N1)C=CC(=C2)O"
+},
+{
+  "smiles": "COC1=CC=CC(=C1)CN2CCN(CC2)CC3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2CCOC3=CC=CC=C3F)C=O"
+},
+{
+  "smiles": "CCOC(=O)C(=CC1=CNC2=C1C=C(C=C2)Br)C(=O)OCC"
+},
+{
+  "smiles": "C1=CC=C(C=C1)COC2=CC3=C(C=C2)NC=C3C=C[N+](=O)[O-]"
+},
+{
+  "smiles": "COC1=CC=C(C=C1)N2C(=O)CC3=CC=CC=C32"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C=CC3=C2NC=C3"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2CC3=CC=C(C=C3)Cl)C(=O)C(=O)O"
+},
+{
+  "smiles": "CCOC1=CC(=CC(=C1O)C(C2=C(NC3=CC=CC=C32)C(=O)O)C4=C(NC5=CC=CC=C54)C(=O)O)Br"
+},
+{
+  "smiles": "COC1=CC(=CC(=C1O)C(C2=C(NC3=CC=CC=C32)C(=O)O)C4=C(NC5=CC=CC=C54)C(=O)O)Cl"
+},
+{
+  "smiles": "COC1=C(C=CC(=C1)C(C2=C(NC3=CC=CC=C32)C(=O)O)C4=C(NC5=CC=CC=C54)C(=O)O)OCC6=CC=CC=C6"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=C(N2)C(=O)O)C(C3=C(C(=CC(=C3)Cl)[N+](=O)[O-])O)C4=C(NC5=CC=CC=C54)C(=O)O"
+},
+{
+  "smiles": "CC1=CC2=C(C=C1)N(C(=C2N=NC3=NC4=C(C5=CC=CC=C5N4C)N=N3)O)C"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=C(N2)O)N=NC(=O)C3=CC=C(C=C3)[N+](=O)[O-]"
+},
+{
+  "smiles": "CC(=O)OCC(C1=CNC2=CC=CC=C21)C3=CNC4=CC=CC=C43"
+},
+{
+  "smiles": "COC1=C(C=C(C=C1)Br)NC(=O)NC2=C3C=CN(C3=CC=C2)CC4=CC(=NC=C4)N"
+},
+{
+  "smiles": "CC1=C(C2=CC=CC=C2N1)C3=CC4=CC=CC=C4N3C"
+},
+{
+  "smiles": "CCC(C)C(C(=O)O)NC(=O)CC1=CNC2=CC=CC=C21"
+},
+{
+  "smiles": "CCC1=C2C(NCCN2C3=C1C=C(C=C3)C)C.Cl"
+},
+{
+  "smiles": "C1CN(C2=C1C3=C(C=C2)NC(=C3)C(=O)N4C[C@@H]5C[C@]56C4=CC(=O)C=C6)C(=O)C7=CC8=C(N7)C=CC9=C8CCN9C(=O)N"
+},
+{
+  "smiles": "CCOC(=O)C1=CC2=C(N1)C=CC=C2O"
+},
+{
+  "smiles": "C1=CC=C(C(=C1)CNCCC2=CNC3=CC=CC=C32)[N+](=O)[O-]"
+},
+{
+  "smiles": "CC1=C(SC=N1)CCN2C3=CC=CC=C3C(=O)C2=O"
+},
+{
+  "smiles": "COC(=O)N1C=CC2=CC=CC=C21"
+},
+{
+  "smiles": "CC1=C(NC2=C1C=C(C=C2)C3=NN=C(N3CC4=CC=CC=C4)SCC(=O)NCC5=CC=CO5)C"
+},
+{
+  "smiles": "C1=CC=C2C(=C1)C(=CN2)CCNCCO"
+},
+{
+  "smiles": "CN(C)CC1=CNC2=C1C=C(C=C2)N"
+},
+{
+  "smiles": "CCN(CC)CCC1=CNC2=C1C=CC(=C2)F.Cl"
+},
+{
+  "smiles": "C1COCCN1CC2=CNC3=C2C=C(C=C3)[N+](=O)[O-]"
+},
+{
+  "smiles": "CC(=O)C1=CC2=C(C=C1)NC=C2CCN"
+},
+{
+  "smiles": "CN1CCC2=C(CC1)NC3=CC=CC=C23"
+},
+{
+  "smiles": "CN1C=C(C2=CC=CC=C21)CCC3=CC=NC=C3"
+},
+{
+  "smiles": "C1CCN(C1)CC2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "CN1CCCC1C2=CNC3=CC=CC=C32"
+},
+{
+  "smiles": "COC(=O)C1=CC2=C(C=CN2)C(=C1)OCC3=CC=CC=C3"
+},
+{
+  "smiles": "C1CCN(C1)CCOC2=CC=C(C=C2)C3=C(C4=C(N3)C=CC(=C4)Cl)C5=CC=CC=C5"
+}]
